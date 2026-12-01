@@ -184,7 +184,7 @@ INDEX_BODY = f"""
 <section class="contact photo band" id="contacto"><div class="wrap">
 <div>
 <h2>Cuéntanos tu caso</h2>
-<p class="lead">Escribe lo esencial y te armamos el mensaje para WhatsApp. Te respondemos con una propuesta de cita.</p>
+<p class="lead">Cuéntanos en pocas palabras qué está pasando. Un especialista en tu tema revisará tu mensaje y se pondrá en contacto contigo para orientarte y proponerte una cita.</p>
 <form class="card form" id="fContacto" novalidate>
 <label for="cNombre">Nombre</label><input id="cNombre" autocomplete="name" maxlength="120" required>
 <label for="cArea">Tema</label><select id="cArea">{OPCIONES_AREA}</select>
