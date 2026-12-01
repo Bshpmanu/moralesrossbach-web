@@ -313,15 +313,15 @@ PUBS = [
     dict(tipo="Entrevista", titulo="Propiedad cultural",
          meta="IUS Canal Multimedia · Serie «Actividad creativa universitaria: crea y protege tu capital intelectual» · 20 de noviembre de 2026 · Conduce la Dra. María Guadalupe Ríos Sánchez",
          resumen="Los límites y desafíos de la propiedad cultural desde una perspectiva jurídica y crítica: si las leyes protegen el patrimonio de las comunidades y de los creadores emergentes.",
-         enlaces=[("Ver en YouTube", "https://www.youtube.com/live/04iRY9MULis")], lima=None),
+         enlaces=[("Ver en YouTube", "https://www.youtube.com/live/04iRY9MULis")], lima=None, video="04iRY9MULis"),
     dict(tipo="Entrevista", titulo="Argumentación jurídica y democracia",
          meta="IUS Canal Multimedia · Programa «Categorías sospechosas» · 12 de noviembre de 2026 · Conduce el Dr. José Ramón Narváez Hernández",
          resumen="El voto activo de las personas privadas de la libertad, analizado desde la argumentación jurídica.",
-         enlaces=[("Ver en YouTube", "https://www.youtube.com/live/x839n-Xr9ok")], lima=None),
+         enlaces=[("Ver en YouTube", "https://www.youtube.com/live/x839n-Xr9ok")], lima=None, video="x839n-Xr9ok"),
     dict(tipo="Mesa de análisis", titulo="Ley de Rentas Justas en la Ciudad de México",
          meta="TelediarioMx · 12 de noviembre de 2026 · Con Jaime Núñez, Horacio Urbano y Eduardo Alanís",
          resumen="El alcance de la iniciativa que limita los aumentos de renta a la inflación, la nueva defensoría de las personas inquilinas, la eliminación de requisitos excesivos y su posible efecto en el mercado inmobiliario de la capital.",
-         enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=riQFFjSrnws")], lima=None),
+         enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=riQFFjSrnws")], lima=None, video="riQFFjSrnws"),
     dict(tipo="Conferencia", titulo="Ajustes al Código Nacional de Procedimientos Civiles y Familiares",
          meta="Universidad Juárez Autónoma de Tabasco · 5 de noviembre de 2026",
          resumen="Lagunas y antinomias del Código Nacional: divorcio unilateral, promociones en lengua indígena, conservación de actuaciones y audiencias orales en apelación.",
@@ -338,7 +338,10 @@ def pubs_html():
         elif p["tipo"] == "Libro":
             acciones += '<span class="pub-prox">Próximamente en Editorial Lima</span>'
         img = f'<img class="pub-img" src="{p["portada"]}" alt="Portada: {p["meta"].split(",")[0]}" loading="lazy">' if p.get("portada") else ''
-        out.append(f'<article class="pub{" con-img" if img else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{p["titulo"]}</h2>'
+        if p.get("video"):
+            img = (f'<a class="pub-vid" href="{p["enlaces"][0][1]}" target="_blank" rel="noopener" aria-label="Ver en YouTube">'
+                   f'<img src="https://i.ytimg.com/vi/{p["video"]}/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span></a>')
+        out.append(f'<article class="pub{" con-img" if img else ""}{" con-vid" if p.get("video") else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{p["titulo"]}</h2>'
                    f'<p class="pub-meta">{p["meta"]}</p>' + (f'<p>{p["resumen"]}</p>' if p["resumen"] else '')
                    + (f'<div class="pub-acc">{acciones}</div>' if acciones else '') + '</div></article>')
     return "\n".join(out)
