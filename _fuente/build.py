@@ -4,6 +4,7 @@ dist/     -> sitio final para GitHub Pages (documentos completos)
 preview/  -> vista previa como artifact (la portada va sin <html>/<head>)
 """
 import os, shutil
+from mg_page import mg_body
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WA_NUM = "525652610862"
@@ -30,7 +31,7 @@ def head(title, desc):
 def header(current):
     items = [("index.html#areas", "Áreas", "areas"), ("index.html#sectores", "Sectores", "sectores"),
              ("mg-rent.html", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"),
-             ("index.html#contacto", "Contacto", "contacto")]
+             ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
     return ('<header class="head"><div class="wrap">'
             '<a class="brand" href="index.html"><img src="assets/mr-mark.png" alt="">Morales Rossbach</a>'
@@ -117,7 +118,7 @@ INDEX_BODY = f"""
 <div><b>Gastos aparte</b>La póliza cubre honorarios; copias, derechos, peritos y mudanza los paga el propietario.</div>
 <div><b>Con escritura</b>Para demandar necesitamos copia de la escritura o título de propiedad.</div>
 </div>
-<a class="btn ghost" href="mg-rent.html">Cómo funciona la póliza</a>
+<a class="btn ghost" href="mg-rent.html">Precios, cobertura y cotizador</a>
 </div>
 </div></section>
 
@@ -135,10 +136,11 @@ INDEX_BODY = f"""
 <section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
-<div class="grid3 people">
+<div class="grid3 people four">
 <article><div class="ini" aria-hidden="true">JM</div><h3>Dr. José Manuel Fernández Morales</h3><p class="role">Socio director</p><ul class="list"><li>Doctor en Derecho; miembro del Claustro de Doctoras y Doctores de la Facultad de Derecho de la UNAM</li><li>Profesor en el Tecnológico de Monterrey, Campus Santa Fe</li><li>Cédula profesional 7957236</li></ul></article>
 <article><div class="ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p></article>
 <article><div class="ini" aria-hidden="true">AA</div><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><ul class="list"><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
+<article><div class="ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><ul class="list"><li>Contabilidad de personas físicas y morales</li><li>Declaraciones, nómina y trámites ante el SAT</li></ul></article>
 </div>
 </div></section>
 
@@ -161,45 +163,7 @@ INDEX_BODY = f"""
 </main>
 """
 
-MG_BODY = f"""
-<main>
-<section class="pagehead band"><div class="wrap doc">
-<img src="assets/logo-mgrent-520.png" alt="MG Rent">
-<h1>Póliza jurídica de arrendamiento</h1>
-<p class="lead">La póliza MG Rent es un contrato de servicios jurídicos a futuro: si tu inquilino incumple, el despacho lleva el juicio por ti.</p>
-</div></section>
-
-<section class="band"><div class="wrap doc">
-<h2>Qué cubre</h2>
-<p>La póliza cubre los honorarios de un litigio durante su vigencia, derivado del incumplimiento del contrato de arrendamiento:</p>
-<ul>
-<li>La demanda o la contestación, y todos los escritos hasta la sentencia.</li>
-<li>Los recursos y el amparo relacionados con el juicio.</li>
-<li>La ejecución de la sentencia: lanzamiento del inquilino y cobro de rentas, servicios y daños al inmueble.</li>
-<li>Las diligencias si el inquilino abandona el inmueble.</li>
-</ul>
-<p>Incluye también la cobranza extrajudicial, la negociación de la desocupación o del pago con su convenio, y la representación en mediación o conciliación.</p>
-
-<h2>Qué no cubre</h2>
-<div class="two">
-<div class="box"><h3>Gastos del procedimiento</h3><p style="margin:0">Copias, derechos, certificados, fedatarios, edictos, peritos, fianzas, cerrajero, mudanza, reparaciones y costas en contra del propietario. Te avisamos antes de cada gasto.</p></div>
-<div class="box"><h3>Otros juicios</h3><p style="margin:0">Un segundo juicio, los juicios de terceros, la extinción de dominio y los procedimientos penales, fiscales o administrativos se cotizan aparte.</p></div>
-</div>
-
-<h2>Qué necesitamos de ti</h2>
-<ol>
-<li>Copia de la escritura o título de propiedad, con sus datos de inscripción en el Registro Público. Sin ella no podemos demandar.</li>
-<li>Tu identificación, la boleta predial, el contrato original y los comprobantes de pago o de adeudo.</li>
-<li>El aviso del incumplimiento por correo, dentro de los 10 días naturales siguientes, a la dirección que indica tu póliza.</li>
-</ol>
-
-<h2>Vigencia y precio</h2>
-<p>La póliza dura lo mismo que el contrato de arrendamiento más 30 días. Un juicio iniciado durante la vigencia continúa hasta su conclusión. El precio se fija conforme al tabulador vigente de MG Rent y lo paga el propietario.</p>
-<div class="cta"><a class="btn dark" href="https://wa.me/{WA_NUM}">Cotizar por WhatsApp</a><a class="btn" href="mailto:{MAIL}" style="color:var(--ink)">Cotizar por correo</a></div>
-<p class="note">Este resumen es informativo; lo que obliga a las partes es el contrato de la póliza.</p>
-</div></section>
-</main>
-"""
+MG_BODY = mg_body(None)
 
 AVISO_BODY = f"""
 <main>
@@ -208,7 +172,7 @@ AVISO_BODY = f"""
 <p class="meta">Última actualización: 30 de noviembre de 2026</p>
 
 <h2>Responsable</h2>
-<p>Neyra Fernandez Vega Asociados, S.C., que opera con el nombre comercial Morales Rossbach (el «Despacho»), con domicilio en calle América número 69, colonia Parque San Andrés, Demarcación Territorial Coyoacán, código postal 04040, Ciudad de México, es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+<p>Neyra Fernandez Vega Asociados, S.C., que opera con el nombre comercial Morales Rossbach (el «Despacho»), con domicilio para oír y recibir notificaciones en Calle San Francisco 1626, oficinas 305 y 306, colonia Del Valle Sur, Demarcación Territorial Benito Juárez, código postal 03104, Ciudad de México, es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
 
 <h2>Datos que tratamos</h2>
 <ul>
@@ -243,14 +207,17 @@ AVISO_BODY = f"""
 <h2>Cambios a este aviso</h2>
 <p>Publicaremos cualquier cambio en esta página, con su fecha de actualización.</p>
 <p>Si consideras que tu derecho a la protección de datos fue vulnerado, puedes acudir a la Secretaría Anticorrupción y Buen Gobierno.</p>
+
+<h2>Contacto</h2>
+<p>Calle San Francisco 1626, oficinas 305 y 306, colonia Del Valle Sur, Benito Juárez, 03104, Ciudad de México. Correo: <a href="mailto:{MAIL}">{MAIL}</a>. WhatsApp: {WA_TXT}.</p>
 </div></section>
 </main>
 """
 
 PAGES = {
     "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, familiar, fiscal y marcas.", "", INDEX_BODY),
-    "mg-rent.html": ("MG Rent · Póliza jurídica", "Póliza jurídica de arrendamiento MG Rent: qué cubre, qué no cubre y qué se necesita.", "mg", MG_BODY),
-    "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "", AVISO_BODY),
+    "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
+    "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "aviso", AVISO_BODY),
     "404.html": ("Página no encontrada · Morales Rossbach", "Página no encontrada.", "",
                  '<main><section class="band"><div class="wrap doc"><h1>No encontramos esta página</h1><p class="lead">Puede que la dirección haya cambiado.</p><a class="btn dark" href="index.html">Ir al inicio</a></div></section></main>'),
 }
