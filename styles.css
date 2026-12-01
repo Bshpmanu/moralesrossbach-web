@@ -432,3 +432,20 @@ h3{font-weight:600;letter-spacing:-.01em}
 .faq summary{font-weight:500;font-size:18px}
 .circuit b{font-weight:600}
 .eyebrow{font-style:normal;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+/* Sin desniveles: las filas de cada tarjeta se alinean entre columnas (subgrid) */
+.area h3,.people h3{display:block;min-height:0}
+.people .role,.people .tags{min-height:0}
+@media(min-width:1001px){
+  .grid3.four .area{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;align-content:start}
+  .grid3.four.people article{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:0;align-content:start}
+  .area h3,.people h3{align-self:end}
+  .people .tags{align-self:start}
+}
+@media(min-width:601px) and (max-width:1000px){
+  .grid3.four .area{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0}
+  .grid3.four.people article{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:0}
+}
+.grid3.four{row-gap:0}
+.people .mas{margin-top:4px}
+.people .mas .list{margin-top:10px}
+@media(min-width:601px){.area h3,.people h3{align-self:start}}
