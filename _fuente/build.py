@@ -322,10 +322,6 @@ PUBS = [
          meta="TelediarioMx · 12 de noviembre de 2026 · Con Jaime Núñez, Horacio Urbano y Eduardo Alanís",
          resumen="El alcance de la iniciativa que limita los aumentos de renta a la inflación, la nueva defensoría de las personas inquilinas, la eliminación de requisitos excesivos y su posible efecto en el mercado inmobiliario de la capital.",
          enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=riQFFjSrnws")], lima=None, video="riQFFjSrnws"),
-    dict(tipo="Conferencia", titulo="Ajustes al Código Nacional de Procedimientos Civiles y Familiares",
-         meta="Universidad Juárez Autónoma de Tabasco · 5 de noviembre de 2026",
-         resumen="Lagunas y antinomias del Código Nacional: divorcio unilateral, promociones en lengua indígena, conservación de actuaciones y audiencias orales en apelación.",
-         enlaces=[("Ver en YouTube", "https://www.youtube.com/@Bshpmanu")], lima=None),
 ]
 
 
