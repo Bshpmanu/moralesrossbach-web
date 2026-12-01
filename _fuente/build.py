@@ -341,7 +341,10 @@ def pubs_html():
         if p.get("video"):
             img = (f'<a class="pub-vid" href="{p["enlaces"][0][1]}" target="_blank" rel="noopener" aria-label="Ver en YouTube">'
                    f'<img src="https://i.ytimg.com/vi/{p["video"]}/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span></a>')
-        out.append(f'<article class="pub{" con-img" if img else ""}{" con-vid" if p.get("video") else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{p["titulo"]}</h2>'
+        titulo = (f'<a href="{p["enlaces"][0][1]}" target="_blank" rel="noopener">{p["titulo"]}</a>' if p.get("video") else p["titulo"])
+        if p.get("video"):
+            acciones = ""
+        out.append(f'<article class="pub{" con-img" if img else ""}{" con-vid" if p.get("video") else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{titulo}</h2>'
                    f'<p class="pub-meta">{p["meta"]}</p>' + (f'<p>{p["resumen"]}</p>' if p["resumen"] else '')
                    + (f'<div class="pub-acc">{acciones}</div>' if acciones else '') + '</div></article>')
     return "\n".join(out)
