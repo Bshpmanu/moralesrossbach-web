@@ -11,7 +11,7 @@ SERVICIOS = [
       "Coarrendatario solidario que responde con el inquilino desde la firma",
       "Inventario de entrega y causas de terminación claras"]),
     ("Investigación del inquilino", "Antes de firmar verificamos la identidad del inquilino y de su coarrendatario, su capacidad de pago y sus referencias.",
-     ["Búsquedas pagadas por anticipado", "Mínimo de $1,000.00 MXN"]),
+     ["Costo fijo de $1,000.00 MXN (UN MIL PESOS 00/100 MONEDA NACIONAL)", "Se paga por adelantado"]),
     ("Póliza jurídica", "Preventiva: se contrata al firmar y cubre los honorarios de un juicio completo si después tu inquilino incumple.",
      ["Demanda, recursos, amparo y lanzamiento", "Cobranza extrajudicial y negociación incluidas", "Gastos del juicio aparte"]),
     ("Litigio por incumplimiento", "Si el conflicto ya existe, negociamos y, si hace falta, demandamos. Para propietarios e inquilinos, con o sin póliza.",
@@ -110,7 +110,7 @@ def mg_body(contacto_despacho):
 <p class="lead">Es preventiva: se contrata al firmar el contrato, antes de cualquier conflicto.</p>
 <ol class="steps">
 <li><b>Solicitud</b>Nos compartes la dirección del inmueble, la renta mensual y los datos del inquilino que te interesa. Con la renta calculamos el precio.</li>
-<li><b>Investigación</b>Verificamos al inquilino y a su coarrendatario solidario. Las búsquedas se anticipan con un mínimo de $1,000.00.</li>
+<li><b>Investigación</b>Verificamos al inquilino y a su coarrendatario solidario. La investigación cuesta siempre $1,000.00 MXN y se paga por adelantado.</li>
 <li><b>Firma</b>Redactamos el contrato en tu favor y se firma por DocuSign o en persona. Nos entregas copia de tu escritura.</li>
 <li><b>Cobertura activa</b>Durante el contrato y treinta días más. Si el inquilino incumple, avísanos por correo dentro de los diez días naturales siguientes.</li>
 </ol>
@@ -138,9 +138,9 @@ def mg_body(contacto_despacho):
 <section class="band pricing" id="cotizar"><div class="wrap">
 <div>
 <h2>Precio de la póliza según la renta</h2>
-<p class="lead">Tabulador 2026. Pago único a la firma, más IVA, en pesos mexicanos.</p>
+<p class="lead">Tabulador 2027. Pago único a la firma, más IVA, en pesos mexicanos.</p>
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Renta mensual</th><th class="r">Póliza, más IVA</th></tr></thead><tbody id="tabRangos">{_rows(TABULADOR)}</tbody></table></div>
-<p class="note">Más el anticipo mínimo de $1,000.00 de las búsquedas de verificación del inquilino.</p>
+<p class="note">Más la investigación del inquilino y su coarrendatario: siempre $1,000.00 MXN (UN MIL PESOS 00/100 MONEDA NACIONAL), por adelantado.</p>
 </div>
 <div class="calc" aria-labelledby="calcT">
 <h3 id="calcT">Cotiza tu póliza</h3>
@@ -154,7 +154,7 @@ def mg_body(contacto_despacho):
 <tr><th id="cConcepto">Póliza</th><td id="cPoliza">—</td></tr>
 <tr><th>Firma presencial</th><td id="cViaje">—</td></tr>
 <tr><th>IVA 16 %</th><td id="cIva">—</td></tr>
-<tr><th>Anticipo de búsquedas</th><td>$1,000.00</td></tr>
+<tr><th>Investigación del inquilino</th><td>$1,000.00</td></tr>
 </tbody><tfoot><tr><th>Total inicial</th><td id="cTotal">—</td></tr></tfoot></table>
 <p class="words" id="cLetra"></p>
 <div class="pay" id="pago">
@@ -176,7 +176,7 @@ def mg_body(contacto_despacho):
 <h2>Dónde damos servicio</h2>
 <p class="lead">Firma a distancia por DocuSign sin costo, en cualquier zona. La firma presencial fuera de la Ciudad de México tiene un cargo por desplazamiento.</p>
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Zona</th><th>Estado del inmueble</th><th class="r">Firma presencial, más IVA</th></tr></thead><tbody>{zonas}</tbody></table></div>
-<p class="note">Sin servicio en Aguascalientes, Chiapas, Colima, Durango, Guanajuato, Guerrero, Jalisco, Michoacán, Morelos, Nayarit, Oaxaca, San Luis Potosí, Sinaloa, Tabasco, Tamaulipas, Veracruz y Zacatecas. MG Rent se reserva el derecho de prestar el servicio.</p>
+<p class="note">El cargo por firma presencial es fijo, más IVA, e incluye el traslado y los viáticos de un abogado al lugar de la firma. Sin servicio en Aguascalientes, Chiapas, Colima, Durango, Guanajuato, Guerrero, Jalisco, Michoacán, Morelos, Nayarit, Oaxaca, San Luis Potosí, Sinaloa, Tabasco, Tamaulipas, Veracruz y Zacatecas. MG Rent se reserva el derecho de prestar el servicio.</p>
 </div></section>
 
 <section class="band lit" id="litigio"><div class="wrap">
