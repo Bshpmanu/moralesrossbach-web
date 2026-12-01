@@ -33,7 +33,7 @@ def head(title, desc):
 
 def header(current):
     items = [("index.html#sectores", "Sectores", "sectores"), ("index.html#areas", "Áreas", "areas"),
-             ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("equipo.html", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
+             ("index.html#nosotros", "Nosotros", "nosotros"), ("equipo.html", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
              ("index.html#como", "Cómo trabajamos", "como"), ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
     return ('<header class="head"><div class="wrap">'
@@ -360,12 +360,7 @@ def build():
                 html = head("Sitio Morales Rossbach", desc) + header(cur) + body + FOOTER
                 html = html.replace('href="index.html#', 'href="#')
             elif name.startswith("mg-rent"):
-                # MG Rent vive ahora en su propio dominio; las ligas viejas (correos, Stripe) se redirigen
-                dest = MG_URL + ("" if name == "mg-rent.html" else name)
-                html = ('<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><title>MG Rent</title>'
-                        f'<link rel="canonical" href="{dest}"><script>location.replace("{dest}"+location.search+location.hash)</script>'
-                        f'<noscript><meta http-equiv="refresh" content="0;url={dest}"></noscript></head>'
-                        f'<body><p>MG Rent está ahora en <a href="{dest}">mgrent.mx</a>.</p></body></html>')
+                continue  # MG Rent vive en www.mgrent.mx; aquí solo queda el anuncio de la portada
             else:
                 html = full_doc(t, desc, cur, body)
             open(os.path.join(d, name), "w", encoding="utf-8").write(html)
