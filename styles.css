@@ -191,3 +191,8 @@ section[id]{scroll-margin-top:72px}
 .mg .lead{color:#cfcfcf}
 .mgsite .points div{border-top-color:#8aa0ad;color:#dfe6ea}
 .mgsite .mg .lead{color:#c9d3d8}
+/* Fotos del equipo */
+.people .pic{display:block;width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;border-radius:6px;margin-bottom:16px;filter:grayscale(1)}
+.people .pic.ini{border-radius:6px;background:var(--panel);color:var(--soft);font-size:44px;font-weight:500;letter-spacing:.06em}
+.people .pic{width:min(100%,200px)}
+.people .pic.ini{display:grid;place-items:center}
