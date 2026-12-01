@@ -358,3 +358,41 @@ a.bloq{opacity:.55;cursor:not-allowed}
 .about .wrap{align-items:center}
 .acepto input,.chk input{width:auto!important;flex:none;padding:0}
 .calc{position:static}
+
+/* ===== MG Rent claro: blancos, crema y latón ===== */
+.mgsite{--cream:light-dark(#fbf7ee,#1a2026);--gold:#c99a3f;--gold-soft:light-dark(#f4e7c8,#3a3222);--panel:light-dark(#fbf7ee,#17222a);--line:light-dark(#e8dfcc,#2a3a43)}
+.mgsite .mghero{background:var(--cream) url(assets/mg-edificio.jpg) right 35%/auto 125% no-repeat;color:var(--slate)}
+.mgsite .mghero::before{background:linear-gradient(90deg,var(--cream) 0%,var(--cream) 46%,rgba(251,247,238,.75) 62%,rgba(251,247,238,0) 82%)}
+.mgsite .mghero .mglogo{filter:none}
+.mgsite .mghero h1{color:light-dark(#1f2d35,#f3efe6)}
+.mgsite .mghero .lead{color:light-dark(#4b5a61,#c9d3d8)}
+.mgsite .mghero .facts{color:light-dark(#6b5a33,#d9c08a)}
+.mgsite .mghero .facts span::before{content:"◆ ";color:var(--gold);font-size:10px}
+.mgsite .mghero .btn.solid{background:var(--slate);color:#fff;border-color:var(--slate)}
+.mgsite .mghero .btn.ghost{color:var(--slate);border-color:var(--gold);background:light-dark(#fff,transparent)}
+.mgsite .mghero .copy::before{background:var(--gold)}
+.mgsite #incluye{background:var(--cream);color:var(--ink)}
+.mgsite #incluye .lead{color:var(--soft)}
+.mgsite .incl{border-top-color:var(--gold)}
+.mgsite .incl li{color:var(--ink);border-bottom-color:var(--line)}
+.mgsite .incl li::before{color:var(--gold)}
+.mgsite .tbl th{background:var(--gold-soft);color:light-dark(#3d2f12,#f3e6c8)}
+.mgsite .tbl tbody tr:nth-child(even){background:light-dark(#fdfbf6,#1b232a)}
+.mgsite .know article{background:light-dark(#fff,#17222a);border-top-color:var(--gold)}
+.mgsite .know article:nth-child(1){border-top-color:var(--slate)}
+.mgsite .calc{background:light-dark(#fff,#17222a);border:1px solid var(--line);border-top:3px solid var(--gold);box-shadow:0 18px 40px rgba(120,95,40,.08)}
+.mgsite .stats::before{background:linear-gradient(90deg,rgba(31,45,53,.82),rgba(31,45,53,.45))}
+.mgsite .nums dd{color:#f3dfae}
+.mgsite .contact{background:var(--cream)}
+.mgsite .pagehead{background:var(--cream);color:var(--ink)}
+.mgsite .pagehead img{filter:none}
+.mgsite .pagehead .lead{color:var(--soft)}
+.mgsite .folio p{background:light-dark(#fff,#17222a);border-top-color:var(--gold)}
+.mgsite .uploads li{background:light-dark(#fff,#17222a)}
+.mgsite .uploads li.con{border-color:var(--gold)}
+.mgsite .bar span{background:var(--gold)}
+.mgsite .subnav a:hover{color:var(--gold)}
+@media(max-width:760px){.mgsite .mghero{background-size:cover;background-position:70% center}.mgsite .mghero::before{background:linear-gradient(0deg,var(--cream) 0%,rgba(251,247,238,.94) 55%,rgba(251,247,238,.75) 100%)}}
+.mgsite #como,.mgsite #preguntas,.mgsite #saber{background:light-dark(#fff,var(--bg)) none}
+.mgsite #preguntas{background:var(--cream) none}
+.statq{font-family:var(--serif);font-weight:400}
