@@ -30,7 +30,7 @@ def head(title, desc):
 
 def header(current):
     items = [("index.html#areas", "Áreas", "areas"), ("index.html#sectores", "Sectores", "sectores"),
-             ("mg-rent.html", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"),
+             ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"),
              ("index.html#como", "Cómo trabajamos", "como"), ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
     return ('<header class="head"><div class="wrap">'
@@ -148,7 +148,7 @@ INDEX_BODY = f"""
 <div><b>Gastos aparte</b>La póliza cubre honorarios; copias, derechos, peritos y mudanza los paga el propietario.</div>
 <div><b>Con escritura</b>Para demandar necesitamos copia de la escritura o título de propiedad.</div>
 </div>
-<a class="btn ghost" href="mg-rent.html">Precios, cobertura y cotizador</a>
+<a class="btn ghost" href="https://www.mgrent.mx/">Precios, cobertura y cotizador en mgrent.mx</a>
 </div>
 </div></section>
 
@@ -306,6 +306,13 @@ def build():
             if out == "preview" and name == "index.html":
                 html = head("Sitio Morales Rossbach", desc) + header(cur) + body + FOOTER
                 html = html.replace('href="index.html#', 'href="#')
+            elif name.startswith("mg-rent"):
+                # MG Rent vive ahora en su propio dominio; las ligas viejas (correos, Stripe) se redirigen
+                dest = MG_URL + ("" if name == "mg-rent.html" else name)
+                html = ('<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><title>MG Rent</title>'
+                        f'<link rel="canonical" href="{dest}"><script>location.replace("{dest}"+location.search+location.hash)</script>'
+                        f'<noscript><meta http-equiv="refresh" content="0;url={dest}"></noscript></head>'
+                        f'<body><p>MG Rent está ahora en <a href="{dest}">mgrent.mx</a>.</p></body></html>')
             else:
                 html = full_doc(t, desc, cur, body)
             open(os.path.join(d, name), "w", encoding="utf-8").write(html)
@@ -313,8 +320,9 @@ def build():
 
 
 # ---------- Sitio propio de MG Rent (dominio aparte) ----------
-MG_DOMINIO = os.environ.get("MG_DOMINIO", "")  # p. ej. "www.mgrent.mx"; vacío = aún sin dominio
+MG_DOMINIO = os.environ.get("MG_DOMINIO", "www.mgrent.mx")  # p. ej. "www.mgrent.mx"; vacío = aún sin dominio
 MRA_URL = "https://www.moralesrossbach.com/"
+MG_URL = "https://www.mgrent.mx/"
 
 
 def mg_header():
