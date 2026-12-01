@@ -461,3 +461,7 @@ h3{font-weight:600;letter-spacing:-.01em}
 .grid4 .sec::before{background:linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.85) 100%)}
 .grid4 .sec:hover::before{background:linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.9) 100%)}
 .grid4 .sec:has(details[open])::before{background:rgba(0,0,0,.88)}
+/* Etiquetas del equipo: sin estirarse y en el mismo renglón de la tarjeta */
+.people .tags{align-items:flex-start;align-content:flex-start;align-self:stretch;margin:0 0 16px}
+.people .tags span{white-space:nowrap;line-height:1.35;font-size:12px;padding:3px 9px}
+.people .role{margin-bottom:10px}
