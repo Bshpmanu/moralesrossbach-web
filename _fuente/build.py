@@ -103,21 +103,7 @@ INDEX_BODY = f"""
 <div class="copy">
 <p class="eyebrow">Morales Rossbach · abogados desde 2015</p>
 <h1>Tocando a tu puerta.</h1>
-<p class="lead">Corporativo, litigio, inmobiliario, laboral, fiscal y marcas para empresas y particulares en la Ciudad de México y el interior de la República.</p>
-<div class="cta"><a class="btn solid" href="#contacto">Cuéntanos tu caso</a><a class="btn ghost" href="#areas">Ver áreas de práctica</a></div>
-<div class="facts"><span>Lunes a viernes de 9:00 a 17:00</span><span>Col. Del Valle Sur, Ciudad de México</span></div>
 </div>
-<figure class="hoja" aria-label="Ejemplo ficticio de un dictamen del despacho">
-<p class="hoja-rubro">Dictamen · Asunto: Se emite dictamen</p>
-<p>Inmobiliaria Ficticia, S.A. de C.V. reclama <span class="marca" data-n="1">$480,000.00 MXN de rentas vencidas</span> a su arrendatario, con base en el contrato y en <span class="marca" data-n="2">los estados de cuenta</span> del inmueble…</p>
-<ol class="notas">
-<li><b>Vía.</b> Juicio oral civil ante juez de la Ciudad de México.</li>
-<li><b>Prueba.</b> Contrato, estados de cuenta y requerimiento de pago.</li>
-<li><b>Estrategia.</b> Requerir, conciliar y, si no paga, demandar.</li>
-</ol>
-<figcaption>Caso ficticio, con fines ilustrativos.</figcaption>
-<p class="sello">Convenio en audiencia</p>
-</figure>
 </div></section>
 
 <section class="band" id="areas"><div class="wrap">
