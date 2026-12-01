@@ -32,7 +32,7 @@ def head(title, desc):
 
 
 def header(current):
-    items = [("index.html#sectores", "Sectores", "sectores"), ("index.html#areas", "Áreas", "areas"),
+    items = [("index.html#sectores", "Sectores y áreas", "sectores"),
              ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
              ("index.html#como", "Cómo trabajamos", "como"), ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
