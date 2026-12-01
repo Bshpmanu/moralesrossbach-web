@@ -11,6 +11,7 @@ WA_NUM = "525530167165"
 WA_TXT = "+52 55 3016 7165"
 MAIL = "manuel.morales@moralesrossbach.com"
 YEAR = "2026"
+OG_BASE = "https://www.moralesrossbach.com/assets/"
 WA_FLOTANTE = f'<script src="assets/wa-flotante.js" data-wa="{WA_NUM}" defer></script>\n'
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -24,7 +25,8 @@ def head(title, desc):
             '<meta name="claude:viewport-fit-sides" content="cover">\n'
             f'<meta property="og:title" content="{title}">\n'
             f'<meta property="og:description" content="{desc}">\n'
-            '<meta property="og:image" content="assets/logo-mr-480.png">\n'
+            f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
+            '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
             f'{FONTS}\n<link rel="stylesheet" href="styles.css">\n')
 
@@ -293,7 +295,7 @@ PAGES = {
 def full_doc(title, desc, cur, body):
     return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            + head(title, desc) + '</head>\n' + ("<body class=\"mgsite\">\n" if cur == "mg" else '<body>\n') + header(cur) + body + FOOTER + WA_FLOTANTE + '</body>\n</html>\n')
+            + (head(title, desc).replace("og-mr-200.png", "og-mgrent-200.png") if cur == "mg" else head(title, desc)) + '</head>\n' + ("<body class=\"mgsite\">\n" if cur == "mg" else '<body>\n') + header(cur) + body + FOOTER + WA_FLOTANTE + '</body>\n</html>\n')
 
 
 def build():
@@ -334,7 +336,7 @@ MG_FOOTER = (f'<footer class="foot band"><div class="wrap">'
 
 
 def mg_doc(title, desc, body, extra_head=""):
-    h = head(title, desc).replace("assets/logo-mr-480.png", "assets/logo-mgrent-520.png")
+    h = head(title, desc).replace("og-mr-200.png", "og-mgrent-200.png")
     return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             + h + extra_head + '</head>\n<body class="mgsite">\n' + mg_header() + body + MG_FOOTER + WA_FLOTANTE + '</body>\n</html>\n')
