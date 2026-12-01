@@ -600,3 +600,12 @@ h3{font-weight:600;letter-spacing:-.01em}
 main :is(p,li,dd):not(.eyebrow):not(.role):not(.tags):not(.pub-tipo):not(.pub-meta):not(.meta){text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 main .circuit li{text-align:center}
 main .role{text-align:left}
+
+/* Selector de idioma */
+.langs{display:flex;gap:2px;order:3;font-size:12px;font-weight:600;letter-spacing:.08em}
+.langs a{color:var(--soft);text-decoration:none;padding:4px 6px;border-radius:4px}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:var(--ink);background:var(--panel)}
+@media(max-width:760px){.langs{order:2;margin-left:auto}.head .nav{order:3}}
+.nota-trad{font-size:14px;color:var(--soft);font-style:italic}
+main .herolead{text-align:left}

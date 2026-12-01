@@ -19,15 +19,23 @@
   });
   pintar();
 
+  var LANG = (document.documentElement.lang || 'es').slice(0, 2);
+  var T = ({
+    es: { aviso: 'Acepta el aviso de privacidad para continuar.', nombre: 'Escribe tu nombre.', hola: 'Hola, Morales Rossbach. Soy ', tema: '. Tema: ', acepte: '(Acepté el aviso de privacidad en su sitio.)' },
+    en: { aviso: 'Please accept the privacy notice to continue.', nombre: 'Please enter your name.', hola: 'Hello, Morales Rossbach. My name is ', tema: '. Subject: ', acepte: '(I accepted the privacy notice on your website.)' },
+    pt: { aviso: 'Aceite o aviso de privacidade para continuar.', nombre: 'Escreva seu nome.', hola: 'Olá, Morales Rossbach. Sou ', tema: '. Assunto: ', acepte: '(Aceitei o aviso de privacidade no site de vocês.)' },
+    it: { aviso: "Accetta l'informativa privacy per continuare.", nombre: 'Scrivi il tuo nome.', hola: 'Buongiorno, Morales Rossbach. Sono ', tema: '. Argomento: ', acepte: "(Ho accettato l'informativa privacy sul vostro sito.)" }
+  })[LANG] || null;
+  if (!T) T = { aviso: 'Acepta el aviso de privacidad para continuar.', nombre: 'Escribe tu nombre.', hola: 'Hola, Morales Rossbach. Soy ', tema: '. Tema: ', acepte: '(Acepté el aviso de privacidad en su sitio.)' };
   var f = document.getElementById('fContacto');
   if (f) f.addEventListener('submit', function (e) {
     e.preventDefault();
     var err = document.getElementById('cErr'), nombre = document.getElementById('cNombre').value.trim();
-    if (!aceptado()) { err.textContent = 'Acepta el aviso de privacidad para continuar.'; err.hidden = false; return; }
-    if (nombre.length < 2) { err.textContent = 'Escribe tu nombre.'; err.hidden = false; return; }
+    if (!aceptado()) { err.textContent = T.aviso; err.hidden = false; return; }
+    if (nombre.length < 2) { err.textContent = T.nombre; err.hidden = false; return; }
     err.hidden = true;
     var tema = document.getElementById('cArea').value, msg = document.getElementById('cMsg').value.trim();
-    var texto = 'Hola, Morales Rossbach. Soy ' + nombre + '. Tema: ' + tema + '.' + (msg ? '\n' + msg : '') + '\n(Acepté el aviso de privacidad en su sitio.)';
+    var texto = T.hola + nombre + T.tema + tema + '.' + (msg ? '\n' + msg : '') + '\n' + T.acepte;
     window.location.href = 'https://wa.me/' + (window.MR_WA || '') + '?text=' + encodeURIComponent(texto);
   });
 })();
