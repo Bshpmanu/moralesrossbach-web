@@ -301,9 +301,9 @@ PUBS = [
     dict(tipo="Libro", titulo="La propiedad cultural", meta="Editorial Lima · Próximamente",
          resumen="Estudio sobre la propiedad cultural, desarrollado a partir de la investigación doctoral del autor.",
          enlaces=[], lima="https://limaeditorial.com.mx/"),
-    dict(tipo="Libro", titulo="Contratos de intermediación", meta="En preparación",
+    dict(tipo="Libro", titulo="Contratos de intermediación", meta="Centro Clave AVE · En preparación",
          resumen="La comisión mercantil como figura base de la que derivan la agencia y la distribución, con un capítulo de derecho comparado.",
-         enlaces=[], lima=None),
+         enlaces=[], lima=None, prox=False),
     dict(tipo="Artículo", titulo="La importancia de la teoría realista ante el nuevo paradigma judicial en Norteamérica",
          meta="Revista Peruana de Derecho Constitucional, Tribunal Constitucional del Perú · 2025 · Con Ximena Guarneros Mendoza",
          resumen="", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
@@ -335,7 +335,7 @@ def pubs_html():
         acciones = "".join(f'<a class="btn dark" href="{u}" target="_blank" rel="noopener">{t}</a>' for t, u in p["enlaces"])
         if p["lima"]:
             acciones += f'<a class="btn" href="{p["lima"]}" target="_blank" rel="noopener">Ver en Editorial Lima</a>'
-        elif p["tipo"] == "Libro":
+        elif p["tipo"] == "Libro" and p.get("prox", True):
             acciones += '<span class="pub-prox">Próximamente en Editorial Lima</span>'
         img = f'<img class="pub-img" src="{p["portada"]}" alt="Portada: {p["meta"].split(",")[0]}" loading="lazy">' if p.get("portada") else ''
         if p.get("video"):
