@@ -101,8 +101,9 @@ INDEX_BODY = f"""
 <main>
 <section class="hero band"><div class="wrap">
 <div class="copy">
-<p class="eyebrow">Morales Rossbach · abogados desde 2015</p>
+<p class="eyebrow">Morales Rossbach Asociados</p>
 <h1>Tocando a tu puerta.</h1>
+<p class="lead herolead">Abogados desde 2015 para las necesidades de empresas en sectores especializados.</p>
 </div>
 </div></section>
 
