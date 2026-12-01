@@ -137,7 +137,14 @@ INDEX_BODY = f"""
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
 <div class="grid3 people four">
-<article><div class="ini" aria-hidden="true">JM</div><h3>Dr. José Manuel Fernández Morales</h3><p class="role">Socio director</p><ul class="list"><li>Doctor en Derecho; miembro del Claustro de Doctoras y Doctores de la Facultad de Derecho de la UNAM</li><li>Profesor en el Tecnológico de Monterrey, Campus Santa Fe</li><li>Cédula profesional 7957236</li></ul></article>
+<article><div class="ini" aria-hidden="true">JM</div><h3>Dr. José Manuel Fernández Morales</h3><p class="role">Socio director</p><ul class="list">
+<li>Doctor en Derecho por la UNAM, con mención honorífica</li>
+<li>Claustro de Doctoras y Doctores de la Facultad de Derecho, UNAM</li>
+<li>Profesor de derecho privado en el Tecnológico de Monterrey y visitante en el Centro de Estudios Garrigues, Madrid</li>
+<li>Capacitador de jueces federales en el Código Nacional de Procedimientos Civiles y Familiares</li>
+<li>Práctica notarial en la Notaría 116 y asesoría legislativa en el Congreso de la Ciudad de México</li>
+<li>Formación en London School of Economics, Harvard Kennedy School y Garrigues; trabaja en español, inglés, portugués e italiano</li>
+<li>Cédula profesional 7957236</li></ul></article>
 <article><div class="ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p></article>
 <article><div class="ini" aria-hidden="true">AA</div><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><ul class="list"><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
 <article><div class="ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><ul class="list"><li>Contabilidad de personas físicas y morales</li><li>Declaraciones, nómina y trámites ante el SAT</li></ul></article>
@@ -226,7 +233,7 @@ PAGES = {
 def full_doc(title, desc, cur, body):
     return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            + head(title, desc) + '</head>\n<body>\n' + header(cur) + body + FOOTER + '</body>\n</html>\n')
+            + head(title, desc) + '</head>\n' + ("<body class=\"mgsite\">\n" if cur == "mg" else '<body>\n') + header(cur) + body + FOOTER + '</body>\n</html>\n')
 
 
 def build():

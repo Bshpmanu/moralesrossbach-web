@@ -184,3 +184,10 @@ dl.data dd{margin:0;overflow-wrap:anywhere}
 .subnav .wrap{width:max-content;min-width:100%}
 section[id]{scroll-margin-top:72px}
 @media(max-width:760px){section[id],.mgpage section[id]{scroll-margin-top:104px}}
+/* Morales Rossbach en escala de grises; el azul pizarra queda solo en MG Rent */
+:root{--slate:light-dark(#2a2a2a,#1c1c1c);--link:light-dark(#141414,#ececec)}
+.mgsite{--slate:light-dark(#263640,#1b2830);--link:light-dark(#1f3c88,#9db4f0)}
+.points div{border-top-color:#8f8f8f;color:#e4e4e4}
+.mg .lead{color:#cfcfcf}
+.mgsite .points div{border-top-color:#8aa0ad;color:#dfe6ea}
+.mgsite .mg .lead{color:#c9d3d8}
