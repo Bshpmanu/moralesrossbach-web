@@ -102,8 +102,8 @@ INDEX_BODY = f"""
 <section class="hero band"><div class="wrap">
 <div class="copy">
 <p class="eyebrow">Morales Rossbach · abogados desde 2015</p>
-<h1>Resolvemos tu asunto, del contrato a la sentencia.</h1>
-<p class="lead">Corporativo, litigio, inmobiliario, laboral, fiscal y marcas para empresas y particulares en la Ciudad de México y Monterrey.</p>
+<h1>Tocando a tu puerta.</h1>
+<p class="lead">Corporativo, litigio, inmobiliario, laboral, fiscal y marcas para empresas y particulares en la Ciudad de México y el interior de la República.</p>
 <div class="cta"><a class="btn solid" href="#contacto">Cuéntanos tu caso</a><a class="btn ghost" href="#areas">Ver áreas de práctica</a></div>
 <div class="facts"><span>Lunes a viernes de 9:00 a 17:00</span><span>Col. Del Valle Sur, Ciudad de México</span></div>
 </div>
@@ -170,7 +170,7 @@ INDEX_BODY = f"""
 <div>
 <h2>Nosotros</h2>
 <p class="lead">Morales Rossbach nació en 2015 como un despacho pequeño, fundado por los abogados Ricardo Neyra y Manuel Fernández Morales, con una idea sencilla: ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
-<p>Desde entonces hemos crecido asunto por asunto. Hoy participamos en fusiones y adquisiciones de alto calado, llevamos litigios relevantes a nivel nacional y acompañamos a empresas, desarrolladores, inversionistas y propietarios en la Ciudad de México, Monterrey y el resto del país.</p>
+<p>Desde entonces hemos crecido asunto por asunto. Hoy participamos en fusiones y adquisiciones de alto calado, llevamos litigios relevantes a nivel nacional y acompañamos a empresas, desarrolladores, inversionistas y propietarios en la Ciudad de México y el interior de la República.</p>
 <p>Seguimos trabajando como el primer día: escuchamos el asunto completo, preferimos resolver en la negociación o en la primera audiencia y llegamos a sentencia cuando el asunto lo exige.</p>
 <blockquote class="lema"><p>Tocando a tu puerta.</p><footer>Lema del despacho. Como las cartas de San Pablo, que llegaban a cada comunidad, vamos a donde está tu asunto.</footer></blockquote>
 </div>
@@ -182,7 +182,7 @@ INDEX_BODY = f"""
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
 <div class="grid3 people four">
-<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales" loading="lazy"><h3>Dr. Manuel Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><ul class="list">
+<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
 <li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios.</li>
 <li>Secretario técnico de la Comisión de Participación Ciudadana del Congreso de la Ciudad de México y asesor de la Primera Legislatura en iniciativas y dictámenes.</li>
@@ -192,8 +192,9 @@ INDEX_BODY = f"""
 <li>Doctor en Derecho por la UNAM, con mención honorífica; profesor en el Tecnológico de Monterrey y en el Centro de Estudios Garrigues, Madrid.</li>
 <li>Trabaja en español, inglés, portugués e italiano.</li>
 </ul></article>
+<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Migratorio</span><span>Administrativo</span></p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla.</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio.</li></ul></article>
 <article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></article>
-<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora" loading="lazy"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Migratorio</span><span>Administrativo</span></p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla.</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio.</li></ul></article>
+
 <article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></article>
 </div>
 </div></section>
@@ -205,7 +206,7 @@ INDEX_BODY = f"""
 <details><summary>¿Cómo puedo pagar?</summary><p>Por transferencia o con tarjeta de crédito o débito, incluida American Express, sin recargo por pagar con tarjeta. Cada pago lleva su comprobante fiscal.</p></details>
 <details><summary>¿Siempre hay que ir a juicio?</summary><p>No. Primero buscamos un acuerdo por escrito. Más del 90 % de nuestros litigios se resuelve en la audiencia preliminar o de conciliación, y llegamos a sentencia cuando el asunto lo exige.</p></details>
 <details><summary>¿Qué llevo a la primera cita?</summary><p>Una explicación breve del asunto y los documentos que tengas a la mano: contratos, escrituras, notificaciones o correos. Si falta algo, te decimos qué es y para qué sirve.</p></details>
-<details><summary>¿Atienden fuera de la Ciudad de México?</summary><p>Sí. Atendemos en nuestra oficina de la colonia Del Valle Sur y a distancia en Monterrey y el resto del país, con firma electrónica cuando el trámite lo permite.</p></details>
+<details><summary>¿Atienden fuera de la Ciudad de México?</summary><p>Sí. Atendemos en nuestra oficina de la colonia Del Valle Sur y a distancia en el interior de la República, con firma electrónica cuando el trámite lo permite.</p></details>
 <details><summary>¿Lo que les cuente es confidencial?</summary><p>Sí. Lo que nos compartes queda protegido por el secreto profesional y lo tratamos conforme a nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a>.</p></details>
 </div>
 </div></section>
@@ -290,7 +291,7 @@ AVISO_BODY = f"""
 """
 
 PAGES = {
-    "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, laboral, fiscal y marcas.", "", INDEX_BODY),
+    "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en la Ciudad de México y el interior de la República: corporativo, litigio, inmobiliario, laboral, fiscal y marcas.", "", INDEX_BODY),
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
     "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
