@@ -115,7 +115,7 @@ def mg_body(contacto_despacho):
 <li><b>Cobertura activa</b>Durante el contrato y treinta días más. Si el inquilino incumple, avísanos por correo dentro de los diez días naturales siguientes.</li>
 </ol>
 </div>
-<img class="side" src="assets/foto-firma.jpg" alt="Pluma fuente sobre una hoja escrita a mano" loading="lazy">
+<img class="side" src="assets/mg-firma.jpg" alt="Pluma fuente sobre una hoja escrita a mano" loading="lazy">
 </div></section>
 
 <section class="mg band" id="incluye"><div class="wrap single">

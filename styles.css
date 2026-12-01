@@ -106,7 +106,7 @@ dl.data dd{margin:0;overflow-wrap:anywhere}
 @media(max-width:600px){.grid3.four{grid-template-columns:minmax(0,1fr)}.grid3.four article:nth-child(2n){padding-left:0;border-left:0}}
 
 /* MG Rent */
-.mghero{position:relative;display:grid;align-items:end;min-height:min(78svh,700px);background:#1b2830 url(assets/foto-edificio.jpg) right 30%/auto 130% no-repeat;color:var(--band-ink)}
+.mghero{position:relative;display:grid;align-items:end;min-height:min(78svh,700px);background:#1b2830 url(assets/mg-edificio.jpg) right 30%/auto 130% no-repeat;color:var(--band-ink)}
 .mghero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#263640 0%,rgba(38,54,64,.96) 45%,rgba(38,54,64,.35) 80%,rgba(38,54,64,.15) 100%)}
 .mghero .wrap{position:relative;width:100%}
 .mghero .copy{max-width:640px}
@@ -161,7 +161,7 @@ dl.data dd{margin:0;overflow-wrap:anywhere}
 .calc .note{margin-top:4px}
 .lit .two{margin-top:22px}
 .lit .box .list{margin-top:6px}
-.stats{background-image:url(assets/foto-torre.jpg);min-height:420px;display:grid;align-items:center}
+.stats{background-image:url(assets/mg-torre.jpg);min-height:420px;display:grid;align-items:center}
 .stats::before{background:linear-gradient(90deg,rgba(20,30,36,.92),rgba(20,30,36,.6))}
 .eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#c4cfd4;margin-bottom:8px}
 .statq{font-family:Jost,sans-serif;font-weight:500;font-size:clamp(24px,3vw,34px);line-height:1.2;max-width:26ch;margin:0}
@@ -196,3 +196,28 @@ section[id]{scroll-margin-top:72px}
 .people .pic.ini{border-radius:6px;background:var(--panel);color:var(--soft);font-size:44px;font-weight:500;letter-spacing:.06em}
 .people .pic{width:min(100%,200px)}
 .people .pic.ini{display:grid;place-items:center}
+/* Fotos del equipo en recuadro chico */
+.people .pic{width:96px;height:96px;aspect-ratio:auto;object-fit:cover;object-position:center 22%;border-radius:8px;margin-bottom:14px}
+.people .pic.ini{font-size:26px;width:96px;height:96px}
+
+/* MG Rent: paleta propia (pizarra, latón y papel), solo en sus páginas */
+.mgsite{--laton:#B9893A;--laton-claro:#D9AA5E;--panel:light-dark(#eef2f4,#17222a);--line:light-dark(#d5dee2,#2a3a43)}
+.mgsite .btn.dark{background:var(--slate);border-color:var(--slate);color:#fff}
+.mgsite .mghero .copy::before{content:"";display:block;width:90px;height:3px;background:var(--laton-claro);margin-bottom:22px;order:-1}
+.mgsite .mghero .mglogo{margin-bottom:18px}
+.mgsite .steps li::before,.mgsite .know .k{color:var(--laton)}
+.mgsite .incl li::before{color:var(--laton-claro)}
+.mgsite .incl{border-top-color:var(--laton-claro)}
+.mgsite .eyebrow{color:var(--laton-claro)}
+.mgsite .nums div{border-top-color:var(--laton-claro)}
+.mgsite .tbl tr.on td{background:light-dark(#f6ebd6,#3a3222)}
+.mgsite .tbl tr.on td:first-child{box-shadow:inset 4px 0 0 var(--laton)}
+.mgsite .know article{border-top:3px solid var(--slate)}
+.mgsite .know article:nth-child(1){border-top-color:var(--laton)}
+.mgsite .faq summary::after{color:var(--laton)}
+.mgsite .subnav a:hover{color:var(--slate)}
+.mgsite .money:focus-within{outline-color:var(--laton)}
+.mgsite .calc{border-top:3px solid var(--laton)}
+.mgsite .lit .box h3,.mgsite .svc h3{color:light-dark(var(--slate),#e8eef1)}
+.mgsite .contact{background:var(--panel)}
+.mgsite .nav a[aria-current]{text-decoration-color:var(--laton);text-decoration-thickness:2px}
