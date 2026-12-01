@@ -307,6 +307,9 @@ PUBS = [
     dict(tipo="Artículo", titulo="La importancia de la teoría realista ante el nuevo paradigma judicial en Norteamérica",
          meta="Revista Peruana de Derecho Constitucional, Tribunal Constitucional del Perú · 2025 · Con Ximena Guarneros Mendoza",
          resumen="", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
+    dict(tipo="Artículo", titulo="Replanteando el derecho patrimonial para la protección artesanal",
+         meta="Revista de Investigaciones Jurídicas, Escuela Libre de Derecho y Tirant lo Blanch, núm. 47 · 2023 · pp. 223-240",
+         resumen="", enlaces=[("Leer la revista", "https://www.eld.edu.mx/Revista-de-Investigaciones-Juridicas/RIJ-47/RIJ-47.pdf")], lima=None),
     dict(tipo="Artículo", titulo="Bitcoin no blockchain: censura y centralismo",
          meta="Revista Iberoamericana de Derecho Informático, segunda época, núm. 8 · Primer semestre de 2020 · Con Rodrigo Franco Pérez",
          resumen="", enlaces=[], lima=None, portada="assets/pub-revista-derecho-informatico-2020.jpg"),
@@ -322,6 +325,12 @@ PUBS = [
          meta="TelediarioMx · 12 de noviembre de 2026 · Con Jaime Núñez, Horacio Urbano y Eduardo Alanís",
          resumen="El alcance de la iniciativa que limita los aumentos de renta a la inflación, la nueva defensoría de las personas inquilinas, la eliminación de requisitos excesivos y su posible efecto en el mercado inmobiliario de la capital.",
          enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=riQFFjSrnws")], lima=None, video="riQFFjSrnws"),
+    dict(tipo="Video", titulo="La inimpugnabilidad de la Constitución: ¿es inconvencional?",
+         meta="IUS Canal Multimedia · Con el Dr. Roberto Ávila Ornelas",
+         resumen="", enlaces=[("Ver en YouTube", "https://www.youtube.com/live/KZ75E8iKDOE")], lima=None, video="KZ75E8iKDOE"),
+    dict(tipo="Video", titulo="Derechos humanos en la actualidad",
+         meta="División de Estudios de Posgrado, Facultad de Derecho de la UNAM · Con el Dr. Roberto Ávila Ornelas",
+         resumen="", enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=ij9nGixTrOA")], lima=None, video="ij9nGixTrOA"),
 ]
 
 
