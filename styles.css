@@ -240,3 +240,9 @@ section[id]{scroll-margin-top:72px}
 .grid4 .sec:hover::before{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.82) 50%,rgba(0,0,0,.92) 100%)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
 .tags span{font-size:12.5px;font-weight:500;padding:3px 10px;border:1px solid var(--ink);border-radius:999px;color:var(--ink)}
+/* Cuatro columnas iguales: el espacio va en la separación, la línea divisoria al centro del hueco */
+.grid3.four{column-gap:48px}
+.grid3.four article,.grid3.four article:not(:nth-child(3n+1)),.grid3.four article:not(:nth-child(4n+1)),.grid3.four article:nth-child(2n){padding-left:0;padding-right:0;border-left:0;position:relative}
+.grid3.four article:not(:nth-child(4n+1))::before{content:"";position:absolute;top:0;bottom:0;left:-24px;border-left:1px solid var(--line)}
+@media(max-width:1000px){.grid3.four article:not(:nth-child(4n+1))::before{display:none}.grid3.four article:nth-child(2n)::before{display:block}}
+@media(max-width:600px){.grid3.four article:nth-child(2n)::before{display:none}}
