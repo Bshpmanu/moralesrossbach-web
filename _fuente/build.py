@@ -33,7 +33,7 @@ def head(title, desc):
 
 def header(current):
     items = [("index.html#areas", "Áreas", "areas"), ("index.html#sectores", "Sectores", "sectores"),
-             ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
+             ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("equipo.html", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
              ("index.html#como", "Cómo trabajamos", "como"), ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
     return ('<header class="head"><div class="wrap">'
@@ -162,33 +162,12 @@ INDEX_BODY = f"""
 <p>Desde entonces hemos crecido asunto por asunto. Hoy participamos en fusiones y adquisiciones de alto calado, llevamos litigios relevantes a nivel nacional y acompañamos a empresas, desarrolladores, inversionistas y propietarios en la Ciudad de México y el interior de la República.</p>
 <p>Seguimos trabajando como el primer día: escuchamos el asunto completo, preferimos resolver en la negociación o en la primera audiencia y llegamos a sentencia cuando el asunto lo exige.</p>
 <blockquote class="lema"><p>Tocando a tu puerta.</p><footer>Lema del despacho. Como las cartas de San Pablo, que llegaban a cada comunidad, vamos a donde está tu asunto.</footer></blockquote>
+<p><a class="btn dark" href="equipo.html">Conoce al equipo</a></p>
 </div>
 <img class="side" src="assets/foto-acuerdo.jpg" alt="Dos personas cierran un acuerdo con un apretón de manos" loading="lazy">
 </div></section>
 
 
-<section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
-<h2>Equipo</h2>
-<p class="lead">Las personas que llevan tu asunto.</p>
-<div class="grid3 people four five">
-<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
-<li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
-<li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios.</li>
-<li>Secretario técnico de la Comisión de Participación Ciudadana del Congreso de la Ciudad de México y asesor de la Primera Legislatura en iniciativas y dictámenes.</li>
-<li>Práctica notarial en la Notaría 116 de la Ciudad de México.</li>
-<li>Litigio y proyectos de energía con el Estudio Jurídico López-Ibor Mayor y Asociados.</li>
-<li>Capacitador de jueces federales en el Código Nacional de Procedimientos Civiles y Familiares.</li>
-<li>Doctor en Derecho por la UNAM, con mención honorífica; profesor en el Tecnológico de Monterrey y en el Centro de Estudios Garrigues, Madrid.</li>
-<li>Trabaja en español, inglés, portugués e italiano.</li>
-</ul></details></article>
-<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora"><h3>Lic. Alejandra<br>Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Migratorio</span><span>Administrativo</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla.</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio.</li></ul></details></article>
-<article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto<br>Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></details></article>
-
-<article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio<br>Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
-
-<article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult</h3><p class="role">Servicios financieros</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Director de créditos en Alsis y en Hipotecaria Nacional.</li><li>Licenciado en Finanzas.</li><li>Maestro en Desarrollo Inmobiliario.</li></ul></details></article>
-</div>
-</div></section>
 
 <section class="band" id="preguntas"><div class="wrap single">
 <h2>Preguntas frecuentes</h2>
@@ -205,7 +184,7 @@ INDEX_BODY = f"""
 <section class="contact photo band" id="contacto"><div class="wrap">
 <div>
 <h2>Cuéntanos tu caso</h2>
-<p class="lead">Escribe lo esencial y te armamos el mensaje para WhatsApp. Te respondemos con una propuesta de cita.</p>
+<p class="lead">Cuéntanos en pocas palabras qué está pasando. Un especialista en tu tema revisará tu mensaje y se pondrá en contacto contigo para orientarte y proponerte una cita.</p>
 <form class="card form" id="fContacto" novalidate>
 <label for="cNombre">Nombre</label><input id="cNombre" autocomplete="name" maxlength="120" required>
 <label for="cArea">Tema</label><select id="cArea">{OPCIONES_AREA}</select>
@@ -324,11 +303,38 @@ PUBS_BODY = f"""<main>
 """
 
 
+EQUIPO_BODY = f"""<main>
+<section class="band team" id="equipo"><div class="wrap">
+<h1>Equipo</h1>
+<p class="lead">Las personas que llevan tu asunto.</p>
+<div class="grid3 people four five">
+<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
+<li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
+<li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios.</li>
+<li>Secretario técnico de la Comisión de Participación Ciudadana del Congreso de la Ciudad de México y asesor de la Primera Legislatura en iniciativas y dictámenes.</li>
+<li>Práctica notarial en la Notaría 116 de la Ciudad de México.</li>
+<li>Litigio y proyectos de energía con el Estudio Jurídico López-Ibor Mayor y Asociados.</li>
+<li>Capacitador de jueces federales en el Código Nacional de Procedimientos Civiles y Familiares.</li>
+<li>Doctor en Derecho por la UNAM, con mención honorífica; profesor en el Tecnológico de Monterrey y en el Centro de Estudios Garrigues, Madrid.</li>
+<li>Trabaja en español, inglés, portugués e italiano.</li>
+</ul></details></article>
+<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora"><h3>Lic. Alejandra<br>Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Migratorio</span><span>Administrativo</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla.</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio.</li></ul></details></article>
+<article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto<br>Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></details></article>
+
+<article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio<br>Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
+
+<article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult</h3><p class="role">Servicios financieros</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Director de créditos en Alsis y en Hipotecaria Nacional.</li><li>Licenciado en Finanzas.</li><li>Maestro en Desarrollo Inmobiliario.</li></ul></details></article>
+</div>
+</div></section>
+</main>
+"""
+
 PAGES = {
     "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en la Ciudad de México y el interior de la República: corporativo, litigio, inmobiliario, laboral, fiscal y marcas.", "", INDEX_BODY),
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
     "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
+    "equipo.html": ("Equipo · Morales Rossbach", "Las personas que llevan tu asunto en Morales Rossbach: abogados, contabilidad y servicios financieros.", "equipo", EQUIPO_BODY),
     "publicaciones.html": ("Publicaciones · Morales Rossbach", "Libros, artículos y conferencias de Manuel Fernández Morales, abogado de Morales Rossbach.", "publicaciones", PUBS_BODY),
     "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "aviso", AVISO_BODY),
     "404.html": ("Página no encontrada · Morales Rossbach", "Página no encontrada.", "",
