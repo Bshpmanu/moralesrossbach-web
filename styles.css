@@ -596,3 +596,7 @@ h3{font-weight:600;letter-spacing:-.01em}
 .pub-prox{font-size:14px;color:var(--soft);font-style:italic}
 @media(max-width:600px){.pub{padding:20px}}
 .team h1{font-size:clamp(32px,4.4vw,46px);margin-bottom:12px}
+/* Texto corrido justificado (los títulos y etiquetas cortas se quedan como están) */
+main :is(p,li,dd):not(.eyebrow):not(.role):not(.tags):not(.pub-tipo):not(.pub-meta):not(.meta){text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+main .circuit li{text-align:center}
+main .role{text-align:left}
