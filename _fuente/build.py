@@ -141,12 +141,14 @@ INDEX_BODY = f"""
 <p class="lead">Las personas que llevan tu asunto.</p>
 <div class="grid3 people four">
 <article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales" loading="lazy"><h3>Dr. Manuel Fernández Morales</h3><p class="role">Socio director</p><ul class="list">
-<li>Doctor en Derecho por la UNAM, con mención honorífica</li>
-<li>Claustro de Doctoras y Doctores de la Facultad de Derecho, UNAM</li>
-<li>Profesor de derecho privado en el Tecnológico de Monterrey y visitante en el Centro de Estudios Garrigues, Madrid</li>
+<li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa</li>
+<li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios</li>
+<li>Secretario técnico de la Comisión de Participación Ciudadana del Congreso de la Ciudad de México y asesor de la Primera Legislatura en iniciativas y dictámenes</li>
+<li>Práctica notarial en la Notaría 116 de la Ciudad de México</li>
+<li>Litigio y proyectos de energía con el Estudio Jurídico López-Ibor Mayor y Asociados</li>
 <li>Capacitador de jueces federales en el Código Nacional de Procedimientos Civiles y Familiares</li>
-<li>Práctica notarial en la Notaría 116 y asesoría legislativa en el Congreso de la Ciudad de México</li>
-<li>Formación en London School of Economics, Harvard Kennedy School y Garrigues; trabaja en español, inglés, portugués e italiano</li>
+<li>Doctor en Derecho por la UNAM, con mención honorífica; profesor en el Tecnológico de Monterrey y en el Centro de Estudios Garrigues, Madrid</li>
+<li>Trabaja en español, inglés, portugués e italiano</li>
 <li>Cédula profesional 7957236</li></ul></article>
 <article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación»</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia»</li><li>Derecho constitucional, amparo y argumentación jurídica</li></ul></article>
 <article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora" loading="lazy"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio</li><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
