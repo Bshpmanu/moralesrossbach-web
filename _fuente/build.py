@@ -299,38 +299,38 @@ AVISO_BODY = f"""
 #   enlaces: lista de (texto, url); lima: url de la ficha en Editorial Lima (None mientras no exista).
 PUBS = [
     dict(tipo="Libro", titulo="La propiedad cultural", meta="Editorial Lima · Próximamente",
-         resumen="Estudio sobre la propiedad cultural, desarrollado a partir de la investigación doctoral del autor.",
+         resumen="¿A quién pertenece una tradición, un diseño artesanal o un saber comunitario? Un estudio a fondo sobre cómo el derecho puede proteger la cultura sin quitársela a quienes la crean.",
          enlaces=[], lima="https://limaeditorial.com.mx/"),
     dict(tipo="Libro", titulo="Contratos de intermediación", meta="Clave Centro AVE · En preparación",
-         resumen="La comisión mercantil como figura base de la que derivan la agencia y la distribución, con un capítulo de derecho comparado.",
+         resumen="Comisión, agencia y distribución explicadas desde su raíz común. Una guía para entender, y negociar mejor, los contratos con los que se mueven los productos en México.",
          enlaces=[("Ver en Clave Centro AVE", "https://clavecentroave.com/")], lima=None, prox=False),
     dict(tipo="Artículo", titulo="La importancia de la teoría realista ante el nuevo paradigma judicial en Norteamérica",
          meta="Revista Peruana de Derecho Constitucional, Tribunal Constitucional del Perú · 2025 · Con Ximena Guarneros Mendoza",
-         resumen="", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
+         resumen="¿Qué pasa cuando los jueces deciden más por convicción que por la letra de la ley? Una lectura realista del giro que vive la justicia en Norteamérica y de por qué importa en América Latina.", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
     dict(tipo="Artículo", titulo="Replanteando el derecho patrimonial para la protección artesanal",
          meta="Revista de Investigaciones Jurídicas, Escuela Libre de Derecho y Tirant lo Blanch, núm. 47 · 2023 · pp. 223-240",
-         resumen="", enlaces=[("Leer la revista", "https://www.eld.edu.mx/Revista-de-Investigaciones-Juridicas/RIJ-47/RIJ-47.pdf")], lima=None),
+         resumen="Muchas veces quienes crean una pieza artesanal no reciben nada cuando se copia o se comercializa. El artículo propone repensar el derecho patrimonial para proteger su trabajo.", enlaces=[("Leer la revista", "https://www.eld.edu.mx/Revista-de-Investigaciones-Juridicas/RIJ-47/RIJ-47.pdf")], lima=None),
     dict(tipo="Artículo", titulo="Bitcoin no blockchain: censura y centralismo",
          meta="Revista Iberoamericana de Derecho Informático, segunda época, núm. 8 · Primer semestre de 2020 · Con Rodrigo Franco Pérez",
-         resumen="", enlaces=[], lima=None, portada="assets/pub-revista-derecho-informatico-2020.jpg"),
+         resumen="¿Bitcoin y la cadena de bloques son lo mismo? Un análisis jurídico de por qué no, y de lo que significan la censura y la centralización para el dinero digital.", enlaces=[], lima=None, portada="assets/pub-revista-derecho-informatico-2020.jpg"),
     dict(tipo="Entrevista", titulo="Propiedad cultural",
          meta="IUS Canal Multimedia · Serie «Actividad creativa universitaria: crea y protege tu capital intelectual» · 20 de noviembre de 2026 · Conduce la Dra. María Guadalupe Ríos Sánchez",
-         resumen="Los límites y desafíos de la propiedad cultural desde una perspectiva jurídica y crítica: si las leyes protegen el patrimonio de las comunidades y de los creadores emergentes.",
+         resumen="¿Las leyes de verdad protegen el patrimonio de las comunidades y de los creadores emergentes? Una conversación sobre los límites y los desafíos de la propiedad cultural.",
          enlaces=[("Ver en YouTube", "https://www.youtube.com/live/04iRY9MULis")], lima=None, video="04iRY9MULis"),
     dict(tipo="Entrevista", titulo="Argumentación jurídica y democracia",
          meta="IUS Canal Multimedia · Programa «Categorías sospechosas» · 12 de noviembre de 2026 · Conduce el Dr. José Ramón Narváez Hernández",
-         resumen="El voto activo de las personas privadas de la libertad, analizado desde la argumentación jurídica.",
+         resumen="¿Debe votar quien está privado de la libertad? Una conversación sobre cómo se construye, y se defiende, un argumento jurídico en una democracia.",
          enlaces=[("Ver en YouTube", "https://www.youtube.com/live/x839n-Xr9ok")], lima=None, video="x839n-Xr9ok"),
     dict(tipo="Mesa de análisis", titulo="Ley de Rentas Justas en la Ciudad de México",
          meta="TelediarioMx · 12 de noviembre de 2026 · Con Jaime Núñez, Horacio Urbano y Eduardo Alanís",
-         resumen="El alcance de la iniciativa que limita los aumentos de renta a la inflación, la nueva defensoría de las personas inquilinas, la eliminación de requisitos excesivos y su posible efecto en el mercado inmobiliario de la capital.",
+         resumen="Si rentas o tienes un inmueble en renta, esta mesa te interesa: qué propone la iniciativa que topa los aumentos a la inflación y cómo podría cambiar el mercado de la Ciudad de México.",
          enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=riQFFjSrnws")], lima=None, video="riQFFjSrnws"),
     dict(tipo="Video", titulo="La inimpugnabilidad de la Constitución: ¿es inconvencional?",
          meta="IUS Canal Multimedia · Con el Dr. Roberto Ávila Ornelas",
-         resumen="", enlaces=[("Ver en YouTube", "https://www.youtube.com/live/KZ75E8iKDOE")], lima=None, video="KZ75E8iKDOE"),
+         resumen="¿Puede una reforma constitucional quedar fuera de todo control? El Dr. Roberto Ávila Ornelas analiza si esa inmunidad choca con los tratados internacionales de derechos humanos.", enlaces=[("Ver en YouTube", "https://www.youtube.com/live/KZ75E8iKDOE")], lima=None, video="KZ75E8iKDOE"),
     dict(tipo="Video", titulo="Derechos humanos en la actualidad",
          meta="División de Estudios de Posgrado, Facultad de Derecho de la UNAM · Con el Dr. Roberto Ávila Ornelas",
-         resumen="", enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=ij9nGixTrOA")], lima=None, video="ij9nGixTrOA"),
+         resumen="Un repaso, con el Dr. Roberto Ávila Ornelas, de los retos que hoy enfrentan los derechos humanos y de cómo se defienden en la práctica.", enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=ij9nGixTrOA")], lima=None, video="ij9nGixTrOA"),
 ]
 
 
@@ -358,7 +358,7 @@ def pubs_html():
 PUBS_BODY = f"""<main>
 <section class="band"><div class="wrap pubs">
 <h1>Publicaciones</h1>
-<p class="lead">Libros, artículos y conferencias de Manuel Fernández Morales. Los libros publicados con <a href="https://limaeditorial.com.mx/" target="_blank" rel="noopener">Editorial Lima</a> pueden adquirirse en su sitio.</p>
+<p class="lead">Mira algunas de las publicaciones de nuestros abogados: libros, artículos, entrevistas y mesas de análisis sobre los temas que trabajamos todos los días.</p>
 <div class="pub-list">
 {pubs_html()}
 </div>
@@ -372,7 +372,7 @@ PAGES = {
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
     "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
-    "publicaciones.html": ("Publicaciones · Morales Rossbach", "Libros, artículos y conferencias de Manuel Fernández Morales, abogado de Morales Rossbach.", "publicaciones", PUBS_BODY),
+    "publicaciones.html": ("Publicaciones · Morales Rossbach", "Libros, artículos, entrevistas y videos de los abogados de Morales Rossbach.", "publicaciones", PUBS_BODY),
     "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "aviso", AVISO_BODY),
     "404.html": ("Página no encontrada · Morales Rossbach", "Página no encontrada.", "",
                  '<main><section class="band"><div class="wrap doc"><h1>No encontramos esta página</h1><p class="lead">Puede que la dirección haya cambiado.</p><a class="btn dark" href="index.html">Ir al inicio</a></div></section></main>'),
