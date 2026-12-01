@@ -409,3 +409,13 @@ main h1,main h2,main h3,.btn,.eyebrow,.facts span,.nav a,.subnav a,.tags span,.c
 @media(min-width:1001px){.grid3.four .area h3,.people h3{min-height:2.3em}.people .role{min-height:1.6em}.people .tags{min-height:58px;align-content:flex-start}}
 .area h3,.people h3{display:flex;align-items:flex-end}
 .grid3 li,.svc li,.lit li,.mg li{text-align:left;hyphens:auto}
+/* Cómo trabajamos: mini diagrama de tres pasos */
+.circuit.tres{grid-template-columns:repeat(3,minmax(0,1fr));max-width:980px;margin-left:auto;margin-right:auto}
+.circuit .paso{position:relative;display:inline-block;margin-bottom:10px}
+.circuit .paso svg{width:34px;height:34px;padding:22px;margin:0;border-width:1.5px}
+.circuit .paso i{position:absolute;top:-2px;right:-4px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font:italic 500 14px/26px var(--serif);text-align:center;z-index:2}
+.circuit.tres li:not(:last-child)::after{top:40px;left:calc(50% + 52px);right:calc(-50% + 52px);border-top:1.5px dashed var(--soft)}
+.circuit.tres li:not(:last-child)::before{content:"";position:absolute;top:36px;right:calc(-50% + 50px);width:8px;height:8px;border-top:1.5px solid var(--soft);border-right:1.5px solid var(--soft);transform:rotate(45deg)}
+.circuit.tres b{font-size:21px}
+.circuit.tres span:not(.paso){max-width:28ch}
+@media(max-width:900px){.circuit.tres{grid-template-columns:minmax(0,1fr);max-width:440px}.circuit.tres li{grid-template-columns:84px 1fr}.circuit .paso{grid-row:1/span 2;margin:0}.circuit.tres li:not(:last-child)::after{top:84px;left:39px;right:auto;bottom:0;border-top:0;border-left:1.5px dashed var(--soft)}.circuit.tres li:not(:last-child)::before{display:none}}
