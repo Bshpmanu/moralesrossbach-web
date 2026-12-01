@@ -1,6 +1,6 @@
 'use strict';
 (function () {
-  var TEL = '525586122141';
+  var TEL = '525530167165';
   var RANGOS = [[5000, 3000], [10000, 3500], [15000, 4000], [20000, 5000], [25000, 6500], [30000, 7700], [35000, 9000], [40000, 10500], [45000, 12000], [50000, 13000]];
   var ANTICIPO = 1000, IVA = 0.16;
   var $ = function (id) { return document.getElementById(id); };

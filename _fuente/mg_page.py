@@ -1,7 +1,7 @@
 """Página de MG Rent: contenido del deck «MG Rent para clientes» y de la landing de MG Rent."""
 
-MG_WA_NUM = "525586122141"
-MG_WA_TXT = "55 8612 2141"
+MG_WA_NUM = "525530167165"
+MG_WA_TXT = "55 3016 7165"
 MG_MAIL = "manuel.morales@moralesrossbach.com"
 
 SERVICIOS = [

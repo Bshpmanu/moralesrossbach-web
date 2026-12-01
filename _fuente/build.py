@@ -7,9 +7,9 @@ import os, shutil
 from mg_page import mg_body
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-WA_NUM = "525652610862"
-WA_TXT = "56 5261 0862"
-MAIL = "manuelfernandezjd@gmail.com"
+WA_NUM = "525530167165"
+WA_TXT = "55 3016 7165"
+MAIL = "manuel.morales@moralesrossbach.com"
 YEAR = "2026"
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -72,8 +72,11 @@ SECTORES = [
 ]
 
 
+AREA_IMG = ["corporativo", "litigio", "administrativo", "familiar", "inmobiliario", "notarial", "laboral", "marcas", "fiscal"]
+
+
 def areas_html():
-    cards = "".join(f'<article><h3>{t}</h3><ul class="list">{"".join(f"<li>{i}</li>" for i in items)}</ul></article>' for t, items in AREAS)
+    cards = "".join(f'<article><img class="aimg" src="assets/area-{AREA_IMG[n]}.jpg" alt="" loading="lazy"><h3>{t}</h3><ul class="list">{"".join(f"<li>{i}</li>" for i in items)}</ul></article>' for n, (t, items) in enumerate(AREAS))
     return cards
 
 

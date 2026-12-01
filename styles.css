@@ -221,3 +221,5 @@ section[id]{scroll-margin-top:72px}
 .mgsite .lit .box h3,.mgsite .svc h3{color:light-dark(var(--slate),#e8eef1)}
 .mgsite .contact{background:var(--panel)}
 .mgsite .nav a[aria-current]{text-decoration-color:var(--laton);text-decoration-thickness:2px}
+/* Imagen por área */
+.grid3 .aimg{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;margin-bottom:16px;filter:grayscale(1)}
