@@ -401,3 +401,11 @@ a.bloq{opacity:.55;cursor:not-allowed}
 .hero h1{font-size:clamp(48px,7.5vw,104px);line-height:1;margin:0;font-style:italic;font-weight:300}
 .hero .copy{max-width:none;padding-bottom:clamp(16px,4vw,48px)}
 .hero .herolead{font-family:var(--serif);font-size:clamp(19px,2vw,24px);color:#e2e2e2;max-width:40ch;margin:18px 0 0}
+/* Texto simétrico: párrafos y listas justificados con división silábica, títulos alineados entre tarjetas */
+main p,main li,main dd,main dt{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+main h1,main h2,main h3,.btn,.eyebrow,.facts span,.nav a,.subnav a,.tags span,.circuit span,.circuit b,.sum th,.sum td,.tbl td,.tbl th,.uploads label,.folio p,.sello,.hoja-rubro,.lema p,.nums dd,.more,.mas summary,.faq summary,.acepto span,.chk,.note,.words,.zone,.err{text-align:left;hyphens:manual}
+.circuit li,.circuit span,.circuit b{text-align:center}
+@media(max-width:900px){.circuit span,.circuit b{text-align:left}}
+@media(min-width:1001px){.grid3.four .area h3,.people h3{min-height:2.3em}.people .role{min-height:1.6em}.people .tags{min-height:58px;align-content:flex-start}}
+.area h3,.people h3{display:flex;align-items:flex-end}
+.grid3 li,.svc li,.lit li,.mg li{text-align:left;hyphens:auto}
