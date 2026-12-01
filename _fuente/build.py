@@ -215,7 +215,7 @@ INDEX_BODY = f"""
 <dt>WhatsApp</dt><dd><a href="https://wa.me/{WA_NUM}" data-gate>{WA_TXT}</a></dd>
 <dt>Correo</dt><dd><a href="mailto:{MAIL}" data-gate>{MAIL}</a></dd>
 <dt>Oficina</dt><dd>Calle San Francisco 1626, oficinas 305 y 306, colonia Del Valle Sur, Demarcación Territorial Benito Juárez, 03104, Ciudad de México</dd>
-<dt>Horario</dt><dd>Lunes a viernes de 9:00 a 17:00</dd>
+<dt>Horario</dt><dd>Lunes a viernes de 9:00 a 17:00, hora de la Ciudad de México (GMT-6)</dd>
 </dl>
 <p class="note">Para escribirnos por cualquier medio, primero acepta el <a href="aviso-de-privacidad.html">aviso de privacidad</a> en el formulario. Usamos tus datos solo para atender tu consulta.</p>
 </div>
