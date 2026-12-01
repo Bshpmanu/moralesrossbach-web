@@ -303,7 +303,7 @@ PUBS = [
          enlaces=[], lima="https://limaeditorial.com.mx/"),
     dict(tipo="Libro", titulo="Contratos de intermediación", meta="Centro Clave AVE · En preparación",
          resumen="La comisión mercantil como figura base de la que derivan la agencia y la distribución, con un capítulo de derecho comparado.",
-         enlaces=[], lima=None, prox=False),
+         enlaces=[("Ver en Centro Clave AVE", "https://clavecentroave.com/")], lima=None, prox=False),
     dict(tipo="Artículo", titulo="La importancia de la teoría realista ante el nuevo paradigma judicial en Norteamérica",
          meta="Revista Peruana de Derecho Constitucional, Tribunal Constitucional del Perú · 2025 · Con Ximena Guarneros Mendoza",
          resumen="", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
