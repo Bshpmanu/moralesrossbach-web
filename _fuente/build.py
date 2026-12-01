@@ -47,23 +47,23 @@ AREAS = [
     ("Corporativo", ["Contratos civiles y mercantiles", "Constitución de sociedades, asambleas y libros corporativos",
                      "Due diligence legal y contable", "Fideicomisos, coinversiones e inversión extranjera"],
      "Constituimos sociedades y llevamos su vida corporativa: asambleas, actas, libros, poderes y cambios de socios. Redactamos y negociamos los contratos del negocio, hacemos due diligence legal y contable antes de comprar o invertir, y estructuramos fideicomisos, coinversiones e inversión extranjera."),
-    ("Litigio civil y mercantil", ["Juicios civiles, mercantiles y ejecutivos", "Amparo",
+    ("Civil y mercantil", ["Juicios civiles, mercantiles y ejecutivos", "Amparo",
                                    "Cobranza judicial y extrajudicial", "Denuncias y querellas en asuntos patrimoniales y mercantiles"],
      "Llevamos juicios civiles, mercantiles y ejecutivos de principio a fin, con amparo cuando hace falta. Antes de demandar requerimos y negociamos; si no hay acuerdo, litigamos con las pruebas preparadas desde el primer escrito. También presentamos denuncias y querellas en asuntos patrimoniales."),
     ("Administrativo", ["Visitas de verificación (PROFECO, Protección Civil y otras autoridades)",
                         "Términos y condiciones y registro de contratos de adhesión", "Licitaciones y contratación pública",
                         "Juicios de nulidad y recursos administrativos"],
      "Te acompañamos en visitas de verificación de PROFECO, Protección Civil y otras autoridades, y combatimos multas y clausuras con recursos y juicios de nulidad. Preparamos términos y condiciones, registramos contratos de adhesión y participamos en licitaciones y contratación pública."),
-    ("Inmobiliario y arrendamiento", ["Compraventas y revisión de títulos", "Prescripción positiva (usucapión)",
+    ("Inmobiliario", ["Compraventas y revisión de títulos", "Prescripción positiva (usucapión)",
                                       "Contratos de arrendamiento y póliza jurídica MG Rent", "Desocupación y cobro de rentas"],
      "Revisamos títulos y gravámenes antes de comprar o vender, preparamos compraventas y regularizamos inmuebles por prescripción positiva. Con MG Rent redactamos contratos de arrendamiento con póliza jurídica y recuperamos inmuebles y rentas cuando el inquilino no cumple."),
     ("Laboral", ["Contratos individuales y colectivos", "Reglamentos interiores de trabajo",
                  "Renuncias, despidos y finiquitos", "Altas ante el IMSS y obligaciones patronales"],
      "Redactamos contratos individuales y colectivos y reglamentos interiores de trabajo, damos de alta ante el IMSS y cumplimos las obligaciones patronales. Negociamos renuncias y finiquitos, y representamos a la empresa en conciliación y ante los tribunales laborales."),
-    ("Marcas y propiedad intelectual", ["Registro y seguimiento de marcas ante el IMPI", "Declaraciones de uso y control de vencimientos",
+    ("Propiedad intelectual", ["Registro y seguimiento de marcas ante el IMPI", "Declaraciones de uso y control de vencimientos",
                                         "Licencias y cesiones de marca", "Procedimientos ante el IMPI y el INDAUTOR"],
      "Buscamos antecedentes, registramos y damos seguimiento a tus marcas ante el IMPI, vigilamos vencimientos y declaraciones de uso, y redactamos licencias y cesiones. Defendemos marcas y obras en procedimientos ante el IMPI y el INDAUTOR."),
-    ("Contabilidad y fiscal", ["Contabilidad de personas físicas y morales", "Declaraciones y timbrado de nómina",
+    ("Fiscal y contable", ["Contabilidad de personas físicas y morales", "Declaraciones y timbrado de nómina",
                                "Inscripción en el RFC y trámites ante el SAT", "Registro en el REPSE"],
      "Llevamos la contabilidad de personas físicas y morales, presentamos declaraciones y timbramos nómina. Hacemos la inscripción en el RFC, los trámites ante el SAT y el registro en el REPSE, y revisamos la carga fiscal de cada operación antes de firmarla."),
 ]
@@ -168,7 +168,7 @@ INDEX_BODY = f"""
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
 <div class="grid3 people four">
-<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
+<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
 <li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios.</li>
 <li>Secretario técnico de la Comisión de Participación Ciudadana del Congreso de la Ciudad de México y asesor de la Primera Legislatura en iniciativas y dictámenes.</li>
@@ -178,10 +178,10 @@ INDEX_BODY = f"""
 <li>Doctor en Derecho por la UNAM, con mención honorífica; profesor en el Tecnológico de Monterrey y en el Centro de Estudios Garrigues, Madrid.</li>
 <li>Trabaja en español, inglés, portugués e italiano.</li>
 </ul></details></article>
-<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Migratorio</span><span>Administrativo</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla.</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio.</li></ul></details></article>
-<article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></details></article>
+<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora"><h3>Lic. Alejandra<br>Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Migratorio</span><span>Administrativo</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla.</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio.</li></ul></details></article>
+<article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto<br>Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></details></article>
 
-<article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
+<article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio<br>Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
 </div>
 </div></section>
 

@@ -449,3 +449,6 @@ h3{font-weight:600;letter-spacing:-.01em}
 .people .mas{margin-top:4px}
 .people .mas .list{margin-top:10px}
 @media(min-width:601px){.area h3,.people h3{align-self:start}}
+/* Títulos de áreas en una sola línea y nombres del equipo siempre en dos: todos al mismo nivel */
+.area h3{white-space:nowrap;font-size:clamp(17px,1.55vw,21px)}
+.people h3{font-size:clamp(17px,1.5vw,20px);line-height:1.2}
