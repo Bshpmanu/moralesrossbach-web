@@ -29,7 +29,7 @@ def head(title, desc):
 
 def header(current):
     items = [("index.html#areas", "Áreas", "areas"), ("index.html#sectores", "Sectores", "sectores"),
-             ("mg-rent.html", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"),
+             ("mg-rent.html", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("index.html#equipo", "Equipo", "equipo"),
              ("index.html#contacto", "Contacto", "contacto")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
     return ('<header class="head"><div class="wrap">'
@@ -127,17 +127,19 @@ INDEX_BODY = f"""
 <p class="lead">Morales Rossbach nació en 2015 para ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
 <p>Trabajamos con empresas, desarrolladores, propietarios y familias. Preferimos resolver en la negociación o en la primera audiencia, y llegamos a sentencia cuando el asunto lo exige.</p>
 <p>Atendemos en nuestras oficinas de Ciudad de México y a distancia en Monterrey y el resto del país.</p>
-<div class="profile">
-<h3>Dr. José Manuel Fernández Morales</h3>
-<p class="role">Socio director</p>
-<ul class="list">
-<li>Doctor en Derecho; miembro del Claustro de Doctoras y Doctores de la Facultad de Derecho de la UNAM</li>
-<li>Profesor de Derecho de las Obligaciones y de Ética Jurídica en el Tecnológico de Monterrey, Campus Santa Fe</li>
-<li>Cédula profesional 7957236</li>
-</ul>
-</div>
 </div>
 <img class="side" src="assets/foto-acuerdo.jpg" alt="Dos personas cierran un acuerdo con un apretón de manos" loading="lazy">
+</div></section>
+
+
+<section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
+<h2>Equipo</h2>
+<p class="lead">Las personas que llevan tu asunto.</p>
+<div class="grid3 people">
+<article><div class="ini" aria-hidden="true">JM</div><h3>Dr. José Manuel Fernández Morales</h3><p class="role">Socio director</p><ul class="list"><li>Doctor en Derecho; miembro del Claustro de Doctoras y Doctores de la Facultad de Derecho de la UNAM</li><li>Profesor en el Tecnológico de Monterrey, Campus Santa Fe</li><li>Cédula profesional 7957236</li></ul></article>
+<article><div class="ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p></article>
+<article><div class="ini" aria-hidden="true">AA</div><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><ul class="list"><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
+</div>
 </div></section>
 
 <section class="contact photo band" id="contacto"><div class="wrap">

@@ -38,7 +38,6 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .photo .wrap{position:relative;width:100%}
 .quote{min-height:360px;display:grid;align-items:center;background-image:url(assets/foto-regata.jpg);background-position:center 75%}
 .quote p{font-family:Jost,Inter,sans-serif;font-weight:500;font-size:clamp(26px,3.4vw,40px);line-height:1.15;letter-spacing:-.01em;max-width:24ch;margin:0}
-.about .profile{margin-top:24px}
 .about img.side{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:8px}
 .contact.photo{background-image:url(assets/foto-atardecer.jpg)}
 .contact.photo .lead{color:#e2e2e2}
@@ -96,3 +95,6 @@ dl.data dd{margin:0;overflow-wrap:anywhere}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img,:root:not([data-theme=light]) .doc-logo{filter:invert(1)}}
 :root[data-theme=dark] .brand img,:root[data-theme=dark] .doc-logo{filter:invert(1)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.people article{padding-top:28px}
+.ini{width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:Jost,sans-serif;font-weight:600;font-size:19px;letter-spacing:.04em;margin-bottom:14px}
+.people .role{margin-bottom:10px}
