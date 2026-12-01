@@ -452,3 +452,12 @@ h3{font-weight:600;letter-spacing:-.01em}
 /* Títulos de áreas en una sola línea y nombres del equipo siempre en dos: todos al mismo nivel */
 .area h3{white-space:nowrap;font-size:clamp(17px,1.55vw,21px)}
 .people h3{font-size:clamp(17px,1.5vw,20px);line-height:1.2}
+/* Sectores: título arriba al mismo nivel en las cuatro tarjetas; «Ver más» abajo */
+.grid4 .sec details{justify-content:flex-start;padding:24px 22px 22px}
+.grid4 .sec details:not([open]) summary{display:flex;flex-direction:column;flex:1;margin-top:0}
+.grid4 .sec details[open] summary{margin-top:0}
+.grid4 .sec summary h3{white-space:nowrap;margin-bottom:10px}
+.grid4 .sec .more{margin-top:auto;align-self:flex-start}
+.grid4 .sec::before{background:linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.85) 100%)}
+.grid4 .sec:hover::before{background:linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.9) 100%)}
+.grid4 .sec:has(details[open])::before{background:rgba(0,0,0,.88)}
