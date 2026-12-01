@@ -414,7 +414,7 @@ def build_mg():
     shutil.rmtree(d, ignore_errors=True)
     os.makedirs(d)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(d, "assets"),
-                    ignore=shutil.ignore_patterns("area-*", "sector-*", "equipo-*", "foto-*", "logo-mr-*"))
+                    ignore=shutil.ignore_patterns("area-*", "sector-*", "equipo-*", "foto-acuerdo*", "foto-atardecer*", "foto-velero*", "logo-mr-*"))
     shutil.copy(os.path.join(ROOT, "styles.css"), d)
     t, desc, _, body = PAGES["mg-rent.html"]
     import re
