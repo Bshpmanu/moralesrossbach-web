@@ -51,7 +51,6 @@ AREAS = [
     ("Administrativo", ["Visitas de verificación (PROFECO, Protección Civil y otras autoridades)",
                         "Términos y condiciones y registro de contratos de adhesión", "Licitaciones y contratación pública",
                         "Juicios de nulidad y recursos administrativos"]),
-    ("Familiar", ["Divorcios y convenios", "Juicios sucesorios", "Acuerdos patrimoniales entre familiares"]),
     ("Inmobiliario y arrendamiento", ["Compraventas y revisión de títulos", "Prescripción positiva (usucapión)",
                                       "Contratos de arrendamiento y póliza jurídica MG Rent", "Desocupación y cobro de rentas"]),
     ("Escrituración y asesoría notarial", ["Preparación y seguimiento de escrituras ante notario",
@@ -76,7 +75,7 @@ SECTORES = [
 ]
 
 
-AREA_IMG = ["corporativo", "litigio", "administrativo", "familiar", "inmobiliario", "notarial", "laboral", "marcas", "fiscal"]
+AREA_IMG = ["corporativo", "litigio", "administrativo", "inmobiliario", "notarial", "laboral", "marcas", "fiscal"]
 
 
 def areas_html():
@@ -93,7 +92,7 @@ INDEX_BODY = f"""
 <section class="hero band"><div class="wrap">
 <div class="copy">
 <h1>Abogados para empresas y particulares</h1>
-<p class="lead">Asesoramos y litigamos desde 2015 en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, familiar, fiscal y marcas.</p>
+<p class="lead">Asesoramos y litigamos desde 2015 en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, notarial, laboral, fiscal y marcas.</p>
 <div class="cta"><a class="btn solid" href="https://wa.me/{WA_NUM}">WhatsApp {WA_TXT}</a><a class="btn ghost" href="mailto:{MAIL}">Escribir un correo</a></div>
 <div class="facts"><span>Lunes a viernes, 9:00 a 17:00</span><span>Col. Del Valle Sur, Ciudad de México</span></div>
 </div>
@@ -102,7 +101,7 @@ INDEX_BODY = f"""
 <section class="band" id="areas"><div class="wrap">
 <h2>Áreas de práctica</h2>
 <p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta la sentencia o la firma ante notario.</p>
-<div class="grid3">{areas_html()}</div>
+<div class="grid3 four">{areas_html()}</div>
 </div></section>
 
 <section class="band" id="sectores" style="padding-top:0"><div class="wrap">
@@ -133,7 +132,7 @@ INDEX_BODY = f"""
 <div>
 <h2>Nosotros</h2>
 <p class="lead">Morales Rossbach nació en 2015 para ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
-<p>Trabajamos con empresas, desarrolladores, propietarios y familias. Preferimos resolver en la negociación o en la primera audiencia, y llegamos a sentencia cuando el asunto lo exige.</p>
+<p>Trabajamos con empresas, desarrolladores, inversionistas y propietarios. Preferimos resolver en la negociación o en la primera audiencia, y llegamos a sentencia cuando el asunto lo exige.</p>
 <p>Atendemos en nuestras oficinas de Ciudad de México y a distancia en Monterrey y el resto del país.</p>
 </div>
 <img class="side" src="assets/foto-acuerdo.jpg" alt="Dos personas cierran un acuerdo con un apretón de manos" loading="lazy">
@@ -155,7 +154,7 @@ INDEX_BODY = f"""
 <li>Trabaja en español, inglés, portugués e italiano</li>
 <li>Cédula profesional 7957236</li></ul></article>
 <article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación»</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia»</li><li>Derecho constitucional, amparo y argumentación jurídica</li></ul></article>
-<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora" loading="lazy"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Administrativo</span></p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio</li><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
+<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora" loading="lazy"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Administrativo</span></p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio</li><li>Litigio civil y mercantil</li><li>Cédula profesional 8599866</li></ul></article>
 <article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR)</li><li>Asesor de proyectos de inversión y consorcios empresariales</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales</li></ul></article>
 </div>
 </div></section>
@@ -196,7 +195,7 @@ AVISO_BODY = f"""
 <li>Datos del asunto: la información y los documentos que nos entregues para atenderlo, que pueden incluir datos patrimoniales o financieros.</li>
 <li>Datos de terceros relacionados con tu asunto, como contrapartes, inquilinos o coarrendatarios, que nos proporciones bajo tu responsabilidad.</li>
 </ul>
-<p>Los datos patrimoniales y financieros se tratan con tu consentimiento expreso. Si un asunto requiere datos sensibles, por ejemplo en materia familiar, te pediremos tu consentimiento expreso y por escrito.</p>
+<p>Los datos patrimoniales y financieros se tratan con tu consentimiento expreso. Si un asunto requiere datos sensibles, te pediremos tu consentimiento expreso y por escrito.</p>
 <p>Este sitio no usa cookies ni herramientas de rastreo.</p>
 
 <h2>Para qué los usamos</h2>
@@ -231,7 +230,7 @@ AVISO_BODY = f"""
 """
 
 PAGES = {
-    "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, familiar, fiscal y marcas.", "", INDEX_BODY),
+    "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, notarial, laboral, fiscal y marcas.", "", INDEX_BODY),
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "aviso", AVISO_BODY),
     "404.html": ("Página no encontrada · Morales Rossbach", "Página no encontrada.", "",
