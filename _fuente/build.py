@@ -197,7 +197,7 @@ INDEX_BODY = f"""
 
 <article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio<br>Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
 
-<article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult</h3><p class="role">Servicios financieros</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Director de créditos en Alsis y en Hipotecaria Nacional.</li><li>Licenciado en Finanzas.</li><li>Maestro en Desarrollo Inmobiliario.</li></ul></details></article>
+<article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult Moreno</h3><p class="role">Servicios financieros</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Director en BBVA.</li><li>Asesor en proyectos estratégicos inmobiliarios y de desarrollo de negocios.</li><li>Licenciado en Administración por la UNAM.</li><li>Maestro en Desarrollo Inmobiliario por el ITAM y la Universidad Complutense de Madrid.</li></ul></details></article>
 </div>
 </div></section>
 
