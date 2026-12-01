@@ -300,7 +300,7 @@ AVISO_BODY = f"""
 PUBS = [
     dict(tipo="Libro", titulo="La propiedad cultural", meta="Editorial Lima · Próximamente",
          resumen="Estudio sobre la propiedad cultural, desarrollado a partir de la investigación doctoral del autor.",
-         enlaces=[], lima=None),
+         enlaces=[], lima="https://limaeditorial.com.mx/"),
     dict(tipo="Libro", titulo="Contratos de intermediación", meta="En preparación",
          resumen="La comisión mercantil como figura base de la que derivan la agencia y la distribución, con un capítulo de derecho comparado.",
          enlaces=[], lima=None),
@@ -350,7 +350,7 @@ def pubs_html():
 PUBS_BODY = f"""<main>
 <section class="band"><div class="wrap pubs">
 <h1>Publicaciones</h1>
-<p class="lead">Libros, artículos y conferencias de Manuel Fernández Morales. Los libros publicados con Editorial Lima pueden adquirirse en su sitio.</p>
+<p class="lead">Libros, artículos y conferencias de Manuel Fernández Morales. Los libros publicados con <a href="https://limaeditorial.com.mx/" target="_blank" rel="noopener">Editorial Lima</a> pueden adquirirse en su sitio.</p>
 <div class="pub-list">
 {pubs_html()}
 </div>
