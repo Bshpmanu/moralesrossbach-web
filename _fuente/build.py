@@ -8,7 +8,7 @@ from mg_page import mg_body, pago_body, docs_body
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WA_NUM = "525530167165"
-WA_TXT = "55 3016 7165"
+WA_TXT = "+52 55 3016 7165"
 MAIL = "manuel.morales@moralesrossbach.com"
 YEAR = "2026"
 
