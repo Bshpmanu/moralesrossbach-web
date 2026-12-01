@@ -419,3 +419,16 @@ main h1,main h2,main h3,.btn,.eyebrow,.facts span,.nav a,.subnav a,.tags span,.c
 .circuit.tres b{font-size:21px}
 .circuit.tres span:not(.paso){max-width:28ch}
 @media(max-width:900px){.circuit.tres{grid-template-columns:minmax(0,1fr);max-width:440px}.circuit.tres li{grid-template-columns:84px 1fr}.circuit .paso{grid-row:1/span 2;margin:0}.circuit.tres li:not(:last-child)::after{top:84px;left:39px;right:auto;bottom:0;border-top:0;border-left:1.5px dashed var(--soft)}.circuit.tres li:not(:last-child)::before{display:none}}
+/* Una sola familia tipográfica en todo el sitio: Public Sans */
+:root{--serif:"Public Sans",system-ui,sans-serif;--sans:"Public Sans",system-ui,sans-serif}
+body,h1,h2,h3,.brand,.btn,input,select,textarea,button{font-family:"Public Sans",system-ui,sans-serif}
+h1,h2{font-weight:300;letter-spacing:-.02em}
+h3{font-weight:600;letter-spacing:-.01em}
+.hero h1{font-weight:300;font-style:normal;letter-spacing:-.035em}
+.hoja-rubro,.sello{font-family:"Public Sans",sans-serif;text-transform:uppercase;font-size:12.5px;letter-spacing:.08em}
+.area .num,.nums dd,.know .k,.lema p,.circuit b,.faq summary,.paytitle,.folio b,.statq,.eyebrow{font-family:"Public Sans",sans-serif}
+.area .num,.nums dd{font-weight:200}
+.lema p{font-weight:300;font-style:italic}
+.faq summary{font-weight:500;font-size:18px}
+.circuit b{font-weight:600}
+.eyebrow{font-style:normal;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
