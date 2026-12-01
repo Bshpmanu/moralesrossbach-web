@@ -167,7 +167,7 @@ INDEX_BODY = f"""
 <section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
-<div class="grid3 people four">
+<div class="grid3 people four five">
 <article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
 <li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios.</li>
@@ -182,6 +182,8 @@ INDEX_BODY = f"""
 <article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto<br>Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza.</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública.</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009.</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación».</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia».</li><li>Derecho constitucional, amparo y argumentación jurídica.</li></ul></details></article>
 
 <article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio<br>Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR).</li><li>En proceso de certificación como Contador Público Certificado (CPC).</li><li>Asesor de proyectos de inversión y consorcios empresariales.</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales.</li></ul></details></article>
+
+<article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult</h3><p class="role">Servicios financieros</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Licenciado en Finanzas.</li><li>Maestro en Desarrollo Inmobiliario.</li><li>Análisis financiero y estructuración de proyectos inmobiliarios.</li></ul></details></article>
 </div>
 </div></section>
 
@@ -310,6 +312,61 @@ def build():
     open(os.path.join(ROOT, "dist", "CNAME"), "w").write("www.moralesrossbach.com\n")
 
 
+# ---------- Sitio propio de MG Rent (dominio aparte) ----------
+MG_DOMINIO = os.environ.get("MG_DOMINIO", "")  # p. ej. "www.mgrent.mx"; vacío = aún sin dominio
+MRA_URL = "https://www.moralesrossbach.com/"
+
+
+def mg_header():
+    items = [("#servicios", "Servicios"), ("#cotizar", "Precios"), ("#zonas", "Cobertura"), ("#litigio", "Litigio"),
+             ("#preguntas", "Preguntas"), ("#mgcontacto", "Contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad")]
+    links = "".join(f'<a href="index.html{h}">{t}</a>' if h.startswith("#") else f'<a href="{h}">{t}</a>' for h, t in items)
+    return ('<header class="head mghead"><div class="wrap">'
+            '<a class="brand mgbrand" href="index.html"><img src="assets/logo-mgrent-520.png" alt="MG Rent"></a>'
+            f'<nav class="nav" aria-label="Principal">{links}<a class="mra" href="{MRA_URL}">Morales Rossbach ↗</a></nav></div></header>\n')
+
+
+MG_FOOTER = (f'<footer class="foot band"><div class="wrap">'
+             f'<span>© {YEAR} MG Rent, área de arrendamientos de <a href="{MRA_URL}">Morales Rossbach</a>. Servicios prestados por Neyra Fernandez Vega Asociados, S.C.</span>'
+             f'<span><a href="aviso-de-privacidad.html">Aviso de privacidad</a> · <a href="index.html#mgcontacto">Contacto</a></span>'
+             '</div></footer>\n')
+
+
+def mg_doc(title, desc, body, extra_head=""):
+    h = head(title, desc).replace("assets/logo-mr-480.png", "assets/logo-mgrent-520.png")
+    return ('<!doctype html>\n<html lang="es-MX">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+            + h + extra_head + '</head>\n<body class="mgsite">\n' + mg_header() + body + MG_FOOTER + '</body>\n</html>\n')
+
+
+def build_mg():
+    d = os.path.join(ROOT, "dist-mg")
+    shutil.rmtree(d, ignore_errors=True)
+    os.makedirs(d)
+    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(d, "assets"),
+                    ignore=shutil.ignore_patterns("area-*", "sector-*", "equipo-*", "foto-*", "logo-mr-*"))
+    shutil.copy(os.path.join(ROOT, "styles.css"), d)
+    t, desc, _, body = PAGES["mg-rent.html"]
+    import re
+    body = re.sub(r'<nav class="subnav".*?</nav>\n?', '', body, flags=re.S)  # el encabezado ya lleva estas ligas
+    canon = f'<link rel="canonical" href="https://{MG_DOMINIO}/">\n' if MG_DOMINIO else ""
+    pages = {
+        "index.html": mg_doc(t, desc, body.replace('href="mg-rent.html', 'href="index.html'), canon),
+        "mg-rent-pago.html": mg_doc(*PAGES["mg-rent-pago.html"][:2], PAGES["mg-rent-pago.html"][3]),
+        "mg-rent-documentos.html": mg_doc(*PAGES["mg-rent-documentos.html"][:2], PAGES["mg-rent-documentos.html"][3]),
+        "aviso-de-privacidad.html": mg_doc("Aviso de privacidad · MG Rent", PAGES["aviso-de-privacidad.html"][1], AVISO_BODY),
+        "404.html": mg_doc("Página no encontrada · MG Rent", "Página no encontrada.",
+                           '<main><section class="band"><div class="wrap doc"><h1>No encontramos esta página</h1><p class="lead">Puede que la dirección haya cambiado.</p><a class="btn dark" href="index.html">Ir al inicio</a></div></section></main>'),
+        # la cancelación de Stripe regresa a /mg-rent.html#cotizar
+        "mg-rent.html": '<!doctype html><meta charset="utf-8"><title>MG Rent</title><meta http-equiv="refresh" content="0;url=index.html"><script>location.replace("index.html"+location.hash)</script>',
+    }
+    for name, html in pages.items():
+        open(os.path.join(d, name), "w", encoding="utf-8").write(html)
+    if MG_DOMINIO:
+        open(os.path.join(d, "CNAME"), "w").write(MG_DOMINIO + "\n")
+
+
 if __name__ == "__main__":
     build()
+    build_mg()
     print("ok")
