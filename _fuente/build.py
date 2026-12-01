@@ -57,9 +57,6 @@ AREAS = [
     ("Inmobiliario y arrendamiento", ["Compraventas y revisión de títulos", "Prescripción positiva (usucapión)",
                                       "Contratos de arrendamiento y póliza jurídica MG Rent", "Desocupación y cobro de rentas"],
      "Revisamos títulos y gravámenes antes de comprar o vender, preparamos compraventas y regularizamos inmuebles por prescripción positiva. Con MG Rent redactamos contratos de arrendamiento con póliza jurídica y recuperamos inmuebles y rentas cuando el inquilino no cumple."),
-    ("Escrituración y asesoría notarial", ["Preparación y seguimiento de escrituras ante notario",
-                                           "Adjudicaciones por herencia", "Poderes, actas y documentos para inscripción"],
-     "Preparamos y damos seguimiento a escrituras ante notario: compraventas, donaciones, adjudicaciones por herencia, poderes y actas. Revisamos que cada instrumento cumpla lo que pedirá el registro, para que se inscriba sin observaciones."),
     ("Laboral", ["Contratos individuales y colectivos", "Reglamentos interiores de trabajo",
                  "Renuncias, despidos y finiquitos", "Altas ante el IMSS y obligaciones patronales"],
      "Redactamos contratos individuales y colectivos y reglamentos interiores de trabajo, damos de alta ante el IMSS y cumplimos las obligaciones patronales. Negociamos renuncias y finiquitos, y representamos a la empresa en conciliación y ante los tribunales laborales."),
@@ -83,7 +80,7 @@ SECTORES = [
 ]
 
 
-AREA_IMG = ["corporativo", "litigio", "administrativo", "inmobiliario", "notarial", "laboral", "marcas", "fiscal"]
+AREA_IMG = ["corporativo", "litigio", "administrativo", "inmobiliario", "laboral", "marcas", "fiscal"]
 
 
 def areas_html():
@@ -106,7 +103,7 @@ INDEX_BODY = f"""
 <div class="copy">
 <p class="eyebrow">Morales Rossbach · abogados desde 2015</p>
 <h1>Resolvemos tu asunto, del contrato a la sentencia.</h1>
-<p class="lead">Corporativo, litigio, inmobiliario, notarial, laboral, fiscal y marcas para empresas y particulares en la Ciudad de México y Monterrey.</p>
+<p class="lead">Corporativo, litigio, inmobiliario, laboral, fiscal y marcas para empresas y particulares en la Ciudad de México y Monterrey.</p>
 <div class="cta"><a class="btn solid" href="#contacto">Cuéntanos tu caso</a><a class="btn ghost" href="#areas">Ver áreas de práctica</a></div>
 <div class="facts"><span>Lunes a viernes de 9:00 a 17:00</span><span>Col. Del Valle Sur, Ciudad de México</span></div>
 </div>
@@ -125,7 +122,7 @@ INDEX_BODY = f"""
 
 <section class="band" id="areas"><div class="wrap">
 <h2>Áreas de práctica</h2>
-<p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta la sentencia o la firma ante notario. Toca «Ver más» en cada área.</p>
+<p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta su conclusión. Toca «Ver más» en cada área.</p>
 <div class="grid3 four">{areas_html()}</div>
 </div></section>
 
@@ -142,7 +139,7 @@ INDEX_BODY = f"""
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H8l-4 4z"/></svg><b>Consulta</b><span>nos cuentas el asunto y revisamos tus documentos</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><b>Dictamen y propuesta</b><span>la vía, los riesgos y los honorarios por etapas, en una tabla</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M6 8h12M6 8l-3 6a3 3 0 0 0 6 0zM18 8l-3 6a3 3 0 0 0 6 0z"/></svg><b>Negociación o juicio</b><span>primero buscamos el acuerdo; si no lo hay, litigamos</span></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Resultado</b><span>convenio, sentencia, escritura o registro, con su seguimiento</span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Resultado</b><span>convenio, sentencia o registro, con su seguimiento</span></li>
 </ol>
 </div></section>
 
@@ -293,7 +290,7 @@ AVISO_BODY = f"""
 """
 
 PAGES = {
-    "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, notarial, laboral, fiscal y marcas.", "", INDEX_BODY),
+    "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, laboral, fiscal y marcas.", "", INDEX_BODY),
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
     "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
