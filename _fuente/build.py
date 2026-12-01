@@ -4,7 +4,7 @@ dist/     -> sitio final para GitHub Pages (documentos completos)
 preview/  -> vista previa como artifact (la portada va sin <html>/<head>)
 """
 import os, shutil
-from mg_page import mg_body
+from mg_page import mg_body, pago_body, docs_body
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 WA_NUM = "525530167165"
@@ -172,9 +172,10 @@ INDEX_BODY = f"""
 <section class="about band" id="nosotros"><div class="wrap">
 <div>
 <h2>Nosotros</h2>
-<p class="lead">Morales Rossbach nació en 2015 para ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
-<p>Trabajamos con empresas, desarrolladores, inversionistas y propietarios. Preferimos resolver en la negociación o en la primera audiencia, y llegamos a sentencia cuando el asunto lo exige.</p>
-<p>Atendemos en nuestras oficinas de Ciudad de México y a distancia en Monterrey y el resto del país.</p>
+<p class="lead">Morales Rossbach nació en 2015 como un despacho pequeño, fundado por los abogados Ricardo Neyra y Manuel Fernández Morales, con una idea sencilla: ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
+<p>Desde entonces hemos crecido asunto por asunto. Hoy participamos en fusiones y adquisiciones de alto calado, llevamos litigios relevantes a nivel nacional y acompañamos a empresas, desarrolladores, inversionistas y propietarios en la Ciudad de México, Monterrey y el resto del país.</p>
+<p>Seguimos trabajando como el primer día: escuchamos el asunto completo, preferimos resolver en la negociación o en la primera audiencia y llegamos a sentencia cuando el asunto lo exige.</p>
+<blockquote class="lema"><p>Tocando a tu puerta.</p><footer>Lema del despacho. Como las cartas de San Pablo, que llegaban a cada comunidad, vamos a donde está tu asunto.</footer></blockquote>
 </div>
 <img class="side" src="assets/foto-acuerdo.jpg" alt="Dos personas cierran un acuerdo con un apretón de manos" loading="lazy">
 </div></section>
@@ -294,6 +295,8 @@ AVISO_BODY = f"""
 PAGES = {
     "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en Ciudad de México y Monterrey: corporativo, litigio, inmobiliario, notarial, laboral, fiscal y marcas.", "", INDEX_BODY),
     "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
+    "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
+    "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
     "aviso-de-privacidad.html": ("Aviso de privacidad · Morales Rossbach", "Aviso de privacidad de Neyra Fernandez Vega Asociados, S.C. (Morales Rossbach).", "aviso", AVISO_BODY),
     "404.html": ("Página no encontrada · Morales Rossbach", "Página no encontrada.", "",
                  '<main><section class="band"><div class="wrap doc"><h1>No encontramos esta página</h1><p class="lead">Puede que la dirección haya cambiado.</p><a class="btn dark" href="index.html">Ir al inicio</a></div></section></main>'),

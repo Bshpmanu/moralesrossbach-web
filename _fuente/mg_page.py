@@ -148,6 +148,7 @@ def mg_body(contacto_despacho):
 <div class="money"><span>$</span><input id="cRenta" inputmode="decimal" autocomplete="off" value="18,000"></div>
 <label for="cEstado">Estado del inmueble</label>
 <select id="cEstado"></select>
+<label class="chk"><input type="checkbox" id="cPresencial"> Quiero firmar en persona (si no, firmas por DocuSign sin costo)</label>
 <p class="zone" id="cZona"></p>
 <table class="sum"><tbody>
 <tr><th id="cConcepto">Póliza</th><td id="cPoliza">—</td></tr>
@@ -156,9 +157,18 @@ def mg_body(contacto_despacho):
 <tr><th>Anticipo de búsquedas</th><td>$1,000.00</td></tr>
 </tbody><tfoot><tr><th>Total inicial</th><td id="cTotal">—</td></tr></tfoot></table>
 <p class="words" id="cLetra"></p>
-<label class="acepto"><input type="checkbox" class="gate-ok"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
-<a class="btn dark" id="cWa" href="https://wa.me/{MG_WA_NUM}" data-gate>Contratar por WhatsApp</a>
-<p class="note">Con DocuSign la firma a distancia no tiene cargo en ninguna zona; el cargo solo aplica si quieres firmar en persona fuera de la Ciudad de México.</p>
+<div class="pay" id="pago">
+<p class="paytitle">Paga en línea con tarjeta</p>
+<label for="pNombre">Nombre completo del propietario</label><input id="pNombre" autocomplete="name" maxlength="120">
+<div class="two-in"><div><label for="pCorreo">Correo</label><input id="pCorreo" type="email" autocomplete="email" maxlength="120"></div>
+<div><label for="pTel">Teléfono</label><input id="pTel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"></div></div>
+<label for="pDir">Dirección del inmueble</label><input id="pDir" autocomplete="street-address" maxlength="300">
+<label class="acepto"><input type="checkbox" class="gate-ok" id="pAcepto"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> y entiendo que la póliza cubre un litigio, no incluye gastos y requiere copia de mi escritura.</span></label>
+<p class="err" id="pErr" hidden></p>
+<button class="btn dark" id="pPagar" type="button" data-gate disabled>Pagar en línea</button>
+<a class="btn ghost-dark" id="cWa" href="https://wa.me/{MG_WA_NUM}" data-gate>Prefiero contratar por WhatsApp</a>
+<p class="note">Pago seguro con Stripe. Después del pago recibes tu folio y el enlace para subir tus documentos.</p>
+</div>
 </div>
 </div></section>
 
@@ -227,4 +237,73 @@ def mg_body(contacto_despacho):
 </main>
 <script src="assets/mg-rent.js" defer></script>
 <script src="assets/sitio.js" defer></script>
+"""
+
+
+def pago_body():
+    return f"""
+<main class="mgpage">
+<section class="pagehead band"><div class="wrap doc">
+<img src="assets/logo-mgrent-520.png" alt="MG Rent">
+<h1 id="tTitulo">Confirmando tu pago…</h1>
+<p class="lead" id="tLead">Un momento, estamos consultando a Stripe.</p>
+</div></section>
+<section class="band"><div class="wrap doc portal">
+<div class="folio" id="tFolio" hidden>
+<p><span>Folio de tu póliza</span><b id="tNum">—</b></p>
+<p><span>Clave para subir documentos</span><b id="tClave">—</b></p>
+<p><span>Total pagado</span><b id="tTotal">—</b></p>
+</div>
+<div id="tSig" hidden>
+<h2>Sigue: súbenos tus documentos</h2>
+<p>Con ellos preparamos tu contrato de arrendamiento y activamos la póliza. También te los pedimos por correo, con el mismo enlace.</p>
+<ol>
+<li>Copia de tu escritura o título de propiedad, con sus datos de inscripción en el Registro Público.</li>
+<li>Tu identificación oficial.</li>
+<li>La boleta predial.</li>
+<li>Los datos o documentos del inquilino y de su coarrendatario, si ya los tienes.</li>
+</ol>
+<a class="btn dark" id="tSubir" href="mg-rent-documentos.html">Subir mis documentos</a>
+</div>
+<p class="err" id="tErr" hidden></p>
+<p class="note">¿Dudas? Escríbenos a <a href="mailto:{MG_MAIL}">{MG_MAIL}</a> con tu folio.</p>
+</div></section>
+</main>
+<script src="assets/mg-portal.js" defer></script>
+"""
+
+
+def docs_body():
+    tipos = [("Escritura o título de propiedad", "escritura"), ("Identificación oficial", "identificacion"), ("Boleta predial", "predial"),
+             ("Documentos del inquilino", "inquilino"), ("Otros documentos", "otros")]
+    filas = "".join(f'<li><label for="f-{k}"><b>{t}</b><span class="fname" id="n-{k}">Ningún archivo</span></label><input id="f-{k}" type="file" data-tipo="{t}" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx"></li>' for t, k in tipos)
+    return f"""
+<main class="mgpage">
+<section class="pagehead band"><div class="wrap doc">
+<img src="assets/logo-mgrent-520.png" alt="MG Rent">
+<h1>Sube tus documentos</h1>
+<p class="lead">Llegan directo a tu expediente en el despacho. Solo los ve el equipo que lleva tu asunto.</p>
+</div></section>
+<section class="band"><div class="wrap doc portal">
+<form id="fDocs" novalidate>
+<div class="two-in"><div><label for="dFolio">Folio</label><input id="dFolio" autocomplete="off" placeholder="MG-261130-ABCD" maxlength="20"></div>
+<div><label for="dClave">Clave</label><input id="dClave" autocomplete="off" maxlength="12"></div></div>
+<label for="dNombre">Tu nombre</label><input id="dNombre" autocomplete="name" maxlength="120">
+<ul class="uploads">{filas}</ul>
+<label for="dNota">¿Algo que debamos saber? (opcional)</label><textarea id="dNota" rows="3" maxlength="1000"></textarea>
+<label class="acepto"><input type="checkbox" class="gate-ok" id="dAcepto"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> y autorizo el tratamiento de los datos de estos documentos para mi asunto.</span></label>
+<p class="err" id="dErr" hidden></p>
+<div class="bar" id="dBar" hidden><span id="dProg"></span></div>
+<button class="btn dark" type="submit" id="dEnviar" data-gate disabled>Enviar documentos</button>
+<p class="note">PDF, fotos (JPG, PNG, HEIC), Word o Excel. Hasta 10 archivos por envío y 15 MB por archivo. Si son más, envíalos en varias tandas.</p>
+</form>
+<div id="dListo" hidden>
+<h2>Recibimos tus documentos</h2>
+<ul id="dLista"></ul>
+<p>Te escribimos si falta algo. Puedes volver a esta página con el mismo folio y clave para enviar más.</p>
+</div>
+</div></section>
+</main>
+<script src="assets/sitio.js" defer></script>
+<script src="assets/mg-portal.js" defer></script>
 """

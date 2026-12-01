@@ -1,6 +1,7 @@
 'use strict';
 (function () {
   var TEL = '525530167165';
+  var API = 'https://mgrent-api.onrender.com';
   var RANGOS = [[5000, 3000], [10000, 3500], [15000, 4000], [20000, 5000], [25000, 6500], [30000, 7700], [35000, 9000], [40000, 10500], [45000, 12000], [50000, 13000]];
   var ANTICIPO = 1000, IVA = 0.16;
   var $ = function (id) { return document.getElementById(id); };
@@ -25,7 +26,7 @@
     if (resto) p.push(menorMil(resto));
     var s = p.join(' ') || 'CERO';
     s += (mill && !miles && !resto) ? ' DE PESOS' : (ent === 1 ? ' PESO' : ' PESOS');
-    return s + ' ' + String(cent).padStart(2, '0') + '/100 M.N.';
+    return s + ' ' + String(cent).padStart(2, '0') + '/100 MONEDA NACIONAL';
   }
 
   var ZONAS = { A: ['Ciudad de México', 0], B: ['Estado de México, zona conurbada', 1200], C: ['Zona C', 3000], D: ['Zona D', 5500], E: ['Zona E', 9000], F: ['Zona F', 13000] };
@@ -46,14 +47,14 @@
     var renta = leer($('cRenta').value), est = ESTADOS[Number(sel.value) || 0], zona = est[1] ? ZONAS[est[1]] : null;
     var set = function (id, t) { $(id).textContent = t; };
     $('cZona').classList.toggle('off', !zona);
-    $('cWa').hidden = !zona;
+    $('cWa').hidden = !zona; $('pago').hidden = !zona;
     if (!zona) { set('cZona', 'Por ahora no damos servicio en ' + est[0] + '.'); ['cPoliza', 'cViaje', 'cIva', 'cTotal'].forEach(function (i) { set(i, '—'); }); set('cLetra', ''); return; }
-    var viaje = zona[1];
-    set('cZona', est[1] === 'A' ? 'Zona A: sin cargo por firma presencial.' : 'Zona ' + est[1] + '. Por DocuSign la firma no tiene cargo.');
+    var presencial = $('cPresencial').checked, viaje = presencial ? zona[1] : 0;
+    set('cZona', !presencial ? 'Firma a distancia por DocuSign, sin costo.' : est[1] === 'A' ? 'Zona A: firma presencial sin cargo.' : 'Zona ' + est[1] + ': firma presencial con cargo por desplazamiento.');
     set('cViaje', viaje ? mxn(viaje) : 'Sin cargo');
     if (!(renta > 0)) { set('cPoliza', '—'); set('cIva', '—'); set('cTotal', '—'); set('cLetra', 'Escribe la renta mensual para calcular.'); return; }
     var i = RANGOS.findIndex(function (r) { return renta <= r[0]; }), cob, desde = '';
-    if (i === -1) { cob = r2(renta * 0.25); desde = 'desde '; set('cConcepto', 'Póliza (mínimo 25 % de la renta)'); }
+    if (i === -1) { cob = r2(renta * 0.25); desde = 'desde '; set('cConcepto', 'Póliza (mínimo 25 % de la renta)'); $('pago').hidden = true; }
     else { cob = RANGOS[i][1]; set('cConcepto', 'Póliza'); }
     var iva = r2((cob + viaje) * IVA), total = r2(cob + viaje + iva + ANTICIPO);
     set('cPoliza', desde + mxn(cob)); set('cIva', desde + mxn(iva)); set('cTotal', desde + mxn(total));
@@ -83,7 +84,17 @@
 
   function fmt(ev) { var n = leer(ev.target.value); if (n > 0) ev.target.value = n.toLocaleString('es-MX', { maximumFractionDigits: 2 }); }
   if ($('cRenta')) {
-    $('cRenta').addEventListener('input', poliza); $('cRenta').addEventListener('blur', fmt); sel.addEventListener('change', poliza); poliza();
+    $('cRenta').addEventListener('input', poliza); $('cRenta').addEventListener('blur', fmt); sel.addEventListener('change', poliza); $('cPresencial').addEventListener('change', poliza); poliza();
+    $('pPagar').addEventListener('click', function () {
+      var err = $('pErr'), b = $('pPagar');
+      var datos = { nombre: $('pNombre').value, correo: $('pCorreo').value, telefono: $('pTel').value, direccion: $('pDir').value,
+        renta: leer($('cRenta').value), estado: ESTADOS[Number(sel.value) || 0][0], presencial: $('cPresencial').checked, acepto: $('pAcepto').checked };
+      err.hidden = true; b.disabled = true; b.textContent = 'Abriendo el pago…';
+      fetch(API + '/api/poliza/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+        .then(function (x) { if (x.ok && x.j.url) { window.location.href = x.j.url; return; } throw new Error(x.j.error || 'No pudimos abrir el pago.'); })
+        .catch(function (e) { err.textContent = (e && e.message && e.message !== 'Failed to fetch') ? e.message : 'El pago en línea no está disponible en este momento. Contrátala por WhatsApp.'; err.hidden = false; b.disabled = false; b.textContent = 'Pagar en línea'; });
+    });
   }
   if ($('lRenta')) {
     ['lRenta', 'lEtapa', 'lSoy'].forEach(function (id) { $(id).addEventListener(id === 'lRenta' ? 'input' : 'change', litigio); });

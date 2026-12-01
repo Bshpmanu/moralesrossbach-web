@@ -81,6 +81,7 @@
 <div class="money"><span>$</span><input id="cRenta" inputmode="decimal" autocomplete="off" value="18,000"></div>
 <label for="cEstado">Estado del inmueble</label>
 <select id="cEstado"></select>
+<label class="chk"><input type="checkbox" id="cPresencial"> Quiero firmar en persona (si no, firmas por DocuSign sin costo)</label>
 <p class="zone" id="cZona"></p>
 <table class="sum"><tbody>
 <tr><th id="cConcepto">Póliza</th><td id="cPoliza">—</td></tr>
@@ -89,9 +90,18 @@
 <tr><th>Anticipo de búsquedas</th><td>$1,000.00</td></tr>
 </tbody><tfoot><tr><th>Total inicial</th><td id="cTotal">—</td></tr></tfoot></table>
 <p class="words" id="cLetra"></p>
-<label class="acepto"><input type="checkbox" class="gate-ok"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
-<a class="btn dark" id="cWa" href="https://wa.me/525530167165" data-gate>Contratar por WhatsApp</a>
-<p class="note">Con DocuSign la firma a distancia no tiene cargo en ninguna zona; el cargo solo aplica si quieres firmar en persona fuera de la Ciudad de México.</p>
+<div class="pay" id="pago">
+<p class="paytitle">Paga en línea con tarjeta</p>
+<label for="pNombre">Nombre completo del propietario</label><input id="pNombre" autocomplete="name" maxlength="120">
+<div class="two-in"><div><label for="pCorreo">Correo</label><input id="pCorreo" type="email" autocomplete="email" maxlength="120"></div>
+<div><label for="pTel">Teléfono</label><input id="pTel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"></div></div>
+<label for="pDir">Dirección del inmueble</label><input id="pDir" autocomplete="street-address" maxlength="300">
+<label class="acepto"><input type="checkbox" class="gate-ok" id="pAcepto"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> y entiendo que la póliza cubre un litigio, no incluye gastos y requiere copia de mi escritura.</span></label>
+<p class="err" id="pErr" hidden></p>
+<button class="btn dark" id="pPagar" type="button" data-gate disabled>Pagar en línea</button>
+<a class="btn ghost-dark" id="cWa" href="https://wa.me/525530167165" data-gate>Prefiero contratar por WhatsApp</a>
+<p class="note">Pago seguro con Stripe. Después del pago recibes tu folio y el enlace para subir tus documentos.</p>
+</div>
 </div>
 </div></section>
 
