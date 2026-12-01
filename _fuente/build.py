@@ -65,10 +65,14 @@ AREAS = [
 ]
 
 SECTORES = [
-    ("Alimentos y bebidas", "Contratos de distribución, inocuidad, importación y exportación, y apertura y operación de restaurantes, bodegas y puntos de venta."),
-    ("Tecnología", "Contratos de desarrollo y licencia de software, confidencialidad, contratación electrónica, activos digitales y propiedad intelectual."),
-    ("Sector financiero", "Estructura legal de financiamientos inmobiliarios, bancarios, de consumo y de seguros; recuperación de cartera y procedimientos ante reguladores."),
-    ("Construcción", "Contratos de obra pública y privada (incluidas APP), licencias y permisos, financiamiento de proyectos y negociaciones colectivas."),
+    ("Alimentos y bebidas", "alimentos", "Contratos de distribución, inocuidad, importación y exportación, y apertura y operación de restaurantes, bodegas y puntos de venta.",
+     "Acompañamos a restaurantes, cafeterías, productores y distribuidores desde la apertura hasta la operación diaria: avisos y licencias de funcionamiento, uso de suelo y protección civil, contratos con proveedores, distribuidores y franquiciatarios, registro de marcas, etiquetado e inocuidad, y defensa en visitas de verificación."),
+    ("Tecnología", "tecnologia", "Contratos de desarrollo y licencia de software, confidencialidad, contratación electrónica, activos digitales y propiedad intelectual.",
+     "Redactamos y negociamos contratos de desarrollo, licencia y servicios de software, acuerdos de confidencialidad y de niveles de servicio, términos y condiciones y avisos de privacidad para plataformas. Protegemos marcas, código y contenidos ante el IMPI y el INDAUTOR, y asesoramos en firma electrónica, contratación en línea y activos digitales."),
+    ("Sector financiero", "financiero", "Estructura legal de financiamientos inmobiliarios, bancarios, de consumo y de seguros; recuperación de cartera y procedimientos ante reguladores.",
+     "Estructuramos financiamientos inmobiliarios, bancarios y de consumo con sus garantías: hipotecas, prendas, fideicomisos y pagarés. Revisamos contratos de adhesión y de seguros, recuperamos cartera por la vía extrajudicial y judicial, y atendemos procedimientos ante la CNBV, la CONDUSEF y otros reguladores."),
+    ("Construcción", "construccion", "Contratos de obra pública y privada (incluidas APP), licencias y permisos, financiamiento de proyectos y negociaciones colectivas.",
+     "Redactamos y revisamos contratos de obra a precio alzado y a precios unitarios, de proyecto y de supervisión. Tramitamos licencias, permisos y manifestaciones de construcción, acompañamos asociaciones público-privadas y financiamiento de proyectos, y resolvemos reclamaciones por atrasos, obra cancelada o pagos pendientes."),
 ]
 
 
@@ -81,7 +85,7 @@ def areas_html():
 
 
 def sectores_html():
-    return "".join(f'<article><h3>{t}</h3><p style="color:var(--soft);font-size:15px;margin:0">{d}</p></article>' for t, d in SECTORES)
+    return "".join(f'<article class="sec" style="background-image:url(assets/sector-{img}.jpg)"><details><summary><h3>{t}</h3><p>{d}</p><span class="more">Ver más</span></summary><p class="long">{l}</p></details></article>' for t, img, d, l in SECTORES)
 
 
 INDEX_BODY = f"""
@@ -103,7 +107,7 @@ INDEX_BODY = f"""
 
 <section class="band" id="sectores" style="padding-top:0"><div class="wrap">
 <h2>Sectores</h2>
-<p class="lead">Conocemos la operación de los giros que más atendemos.</p>
+<p class="lead">Conocemos la operación de los giros que más atendemos. Toca cada uno para ver qué hacemos.</p>
 <div class="grid4">{sectores_html()}</div>
 </div></section>
 
@@ -140,7 +144,7 @@ INDEX_BODY = f"""
 <h2>Equipo</h2>
 <p class="lead">Las personas que llevan tu asunto.</p>
 <div class="grid3 people four">
-<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales" loading="lazy"><h3>Dr. Manuel Fernández Morales</h3><p class="role">Socio director</p><ul class="list">
+<article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales" loading="lazy"><h3>Dr. Manuel Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa</li>
 <li>Abogado general y miembro de consejos de administración de empresas de los sectores financiero, inmobiliario y de servicios</li>
 <li>Secretario técnico de la Comisión de Participación Ciudadana del Congreso de la Ciudad de México y asesor de la Primera Legislatura en iniciativas y dictámenes</li>
@@ -150,9 +154,9 @@ INDEX_BODY = f"""
 <li>Doctor en Derecho por la UNAM, con mención honorífica; profesor en el Tecnológico de Monterrey y en el Centro de Estudios Garrigues, Madrid</li>
 <li>Trabaja en español, inglés, portugués e italiano</li>
 <li>Cédula profesional 7957236</li></ul></article>
-<article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación»</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia»</li><li>Derecho constitucional, amparo y argumentación jurídica</li></ul></article>
-<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora" loading="lazy"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio</li><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
-<article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR)</li><li>Asesor de proyectos de inversión y consorcios empresariales</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales</li></ul></article>
+<article><div class="pic ini" aria-hidden="true">RA</div><h3>Dr. Roberto Ávila Ornelas</h3><p class="role">Abogado asociado</p><p class="tags"><span>Amparo</span><span>Constitucional</span><span>Responsabilidad de servidores públicos</span></p><ul class="list"><li>Secretario de la Presidencia de la Suprema Corte de Justicia de la Nación con el ministro Juan N. Silva Meza</li><li>Titular del Órgano de Quejas de la Secretaría de la Función Pública</li><li>Doctor en Derecho y profesor de posgrado en la Facultad de Derecho de la UNAM desde 2009</li><li>Autor de «La Suprema Corte de Justicia de la Nación y la transición democrática» y de la «Compilación de la normativa del Poder Judicial de la Federación»</li><li>Coautor de la «Constitución Política de los Estados Unidos Mexicanos comentada y con jurisprudencia»</li><li>Derecho constitucional, amparo y argumentación jurídica</li></ul></article>
+<article><img class="pic" src="assets/equipo-alejandra.jpg" alt="Lic. Alejandra Águila Mora" loading="lazy"><h3>Lic. Alejandra Águila Mora</h3><p class="role">Abogada</p><p class="tags"><span>Laboral</span><span>Administrativo</span></p><ul class="list"><li>Licenciada en Derecho por la Universidad Iberoamericana Puebla</li><li>Especialista en derecho laboral, cumplimiento regulatorio y migratorio</li><li>Litigio civil, mercantil y familiar</li><li>Cédula profesional 8599866</li></ul></article>
+<article><div class="pic ini" aria-hidden="true">MC</div><h3>Mtro. Marco Antonio Cabañas</h3><p class="role">Encargado del área contable</p><p class="tags"><span>Fiscal</span><span>Servicios contables</span></p><ul class="list"><li>Maestro por la Universidad Internacional de La Rioja (UNIR)</li><li>Asesor de proyectos de inversión y consorcios empresariales</li><li>Contabilidad, nómina y cumplimiento fiscal ante el SAT de personas físicas y morales</li></ul></article>
 </div>
 </div></section>
 
