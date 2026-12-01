@@ -156,7 +156,8 @@ def mg_body(contacto_despacho):
 <tr><th>Anticipo de búsquedas</th><td>$1,000.00</td></tr>
 </tbody><tfoot><tr><th>Total inicial</th><td id="cTotal">—</td></tr></tfoot></table>
 <p class="words" id="cLetra"></p>
-<a class="btn dark" id="cWa" href="https://wa.me/{MG_WA_NUM}">Contratar por WhatsApp</a>
+<label class="acepto"><input type="checkbox" class="gate-ok"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
+<a class="btn dark" id="cWa" href="https://wa.me/{MG_WA_NUM}" data-gate>Contratar por WhatsApp</a>
 <p class="note">Con DocuSign la firma a distancia no tiene cargo en ninguna zona; el cargo solo aplica si quieres firmar en persona fuera de la Ciudad de México.</p>
 </div>
 </div></section>
@@ -189,7 +190,8 @@ def mg_body(contacto_despacho):
 <select id="lSoy"><option>Propietario</option><option>Inquilino</option></select>
 <table class="sum"><tbody id="lFilas"></tbody><tfoot><tr><th>Total hasta el lanzamiento</th><td id="lTotal">—</td></tr></tfoot></table>
 <p class="words" id="lExtra"></p>
-<a class="btn dark" id="lWa" href="https://wa.me/{MG_WA_NUM}">Contar mi caso por WhatsApp</a>
+<label class="acepto"><input type="checkbox" class="gate-ok"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
+<a class="btn dark" id="lWa" href="https://wa.me/{MG_WA_NUM}" data-gate>Contar mi caso por WhatsApp</a>
 <p class="note">Estimado, más IVA. Un abogado lo confirma al revisar tu contrato y documentos.</p>
 </div>
 </div></section>
@@ -210,12 +212,13 @@ def mg_body(contacto_despacho):
 <div>
 <h2>Hablemos de tu inmueble</h2>
 <p class="lead">Para cotizar necesitamos la dirección del inmueble, la renta mensual y el estado donde se ubica.</p>
-<div class="cta"><a class="btn dark" href="https://wa.me/{MG_WA_NUM}">WhatsApp {MG_WA_TXT}</a><a class="btn" style="color:var(--ink)" href="mailto:{MG_MAIL}">Escribir un correo</a></div>
+<label class="acepto"><input type="checkbox" class="gate-ok"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
+<div class="cta"><a class="btn dark" href="https://wa.me/{MG_WA_NUM}" data-gate>WhatsApp {MG_WA_TXT}</a><a class="btn" style="color:var(--ink)" href="mailto:{MG_MAIL}" data-gate>Escribir un correo</a></div>
 </div>
 <div class="card">
 <dl class="data">
 <dt>WhatsApp</dt><dd>{MG_WA_TXT}</dd>
-<dt>Correo</dt><dd><a href="mailto:{MG_MAIL}">{MG_MAIL}</a></dd>
+<dt>Correo</dt><dd><a href="mailto:{MG_MAIL}" data-gate>{MG_MAIL}</a></dd>
 <dt>Oficina</dt><dd>Calle San Francisco 1626, oficinas 305 y 306, colonia Del Valle Sur, Benito Juárez, 03104, Ciudad de México</dd>
 <dt>Firma</dt><dd>A distancia por DocuSign, sin costo adicional</dd>
 </dl>
@@ -223,4 +226,5 @@ def mg_body(contacto_despacho):
 </div></section>
 </main>
 <script src="assets/mg-rent.js" defer></script>
+<script src="assets/sitio.js" defer></script>
 """
