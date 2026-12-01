@@ -609,3 +609,6 @@ main .role{text-align:left}
 @media(max-width:760px){.langs{order:2;margin-left:auto}.head .nav{order:3}}
 .nota-trad{font-size:14px;color:var(--soft);font-style:italic}
 main .herolead{text-align:left}
+.pub.con-img{display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;align-items:start}
+.pub-img{width:110px;height:auto;border-radius:3px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+@media(max-width:600px){.pub.con-img{grid-template-columns:76px minmax(0,1fr);gap:14px}.pub-img{width:76px}}

@@ -309,7 +309,7 @@ PUBS = [
          resumen="", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
     dict(tipo="Artículo", titulo="Bitcoin no blockchain: censura y centralismo",
          meta="Revista Iberoamericana de Derecho Informático, segunda época, núm. 8 · Primer semestre de 2020 · Con Rodrigo Franco Pérez",
-         resumen="", enlaces=[], lima=None),
+         resumen="", enlaces=[], lima=None, portada="assets/pub-revista-derecho-informatico-2020.jpg"),
     dict(tipo="Conferencia", titulo="Ajustes al Código Nacional de Procedimientos Civiles y Familiares",
          meta="Universidad Juárez Autónoma de Tabasco · 5 de noviembre de 2026",
          resumen="Lagunas y antinomias del Código Nacional: divorcio unilateral, promociones en lengua indígena, conservación de actuaciones y audiencias orales en apelación.",
@@ -325,9 +325,10 @@ def pubs_html():
             acciones += f'<a class="btn" href="{p["lima"]}" target="_blank" rel="noopener">Ver en Editorial Lima</a>'
         elif p["tipo"] == "Libro":
             acciones += '<span class="pub-prox">Próximamente en Editorial Lima</span>'
-        out.append(f'<article class="pub"><p class="pub-tipo">{p["tipo"]}</p><h2>{p["titulo"]}</h2>'
+        img = f'<img class="pub-img" src="{p["portada"]}" alt="Portada: {p["meta"].split(",")[0]}" loading="lazy">' if p.get("portada") else ''
+        out.append(f'<article class="pub{" con-img" if img else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{p["titulo"]}</h2>'
                    f'<p class="pub-meta">{p["meta"]}</p>' + (f'<p>{p["resumen"]}</p>' if p["resumen"] else '')
-                   + (f'<div class="pub-acc">{acciones}</div>' if acciones else '') + '</article>')
+                   + (f'<div class="pub-acc">{acciones}</div>' if acciones else '') + '</div></article>')
     return "\n".join(out)
 
 
