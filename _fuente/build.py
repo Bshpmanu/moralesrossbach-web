@@ -32,7 +32,7 @@ def head(title, desc):
 
 
 def header(current):
-    items = [("index.html#areas", "Áreas", "areas"), ("index.html#sectores", "Sectores", "sectores"),
+    items = [("index.html#sectores", "Sectores", "sectores"), ("index.html#areas", "Áreas", "areas"),
              ("https://www.mgrent.mx/", "MG Rent", "mg"), ("index.html#nosotros", "Nosotros", "nosotros"), ("equipo.html", "Equipo", "equipo"), ("publicaciones.html", "Publicaciones", "publicaciones"),
              ("index.html#como", "Cómo trabajamos", "como"), ("index.html#contacto", "Contacto", "contacto"), ("aviso-de-privacidad.html", "Aviso de privacidad", "aviso")]
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == current else ""}>{t}</a>' for h, t, k in items)
@@ -110,16 +110,16 @@ INDEX_BODY = f"""
 </div>
 </div></section>
 
-<section class="band" id="areas"><div class="wrap">
-<h2>Áreas de práctica</h2>
-<p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta su conclusión. Toca «Ver más» en cada área.</p>
-<div class="grid3 four">{areas_html()}</div>
-</div></section>
-
-<section class="band" id="sectores" style="padding-top:0"><div class="wrap">
+<section class="band" id="sectores"><div class="wrap">
 <h2>Sectores</h2>
 <p class="lead">Conocemos la operación de los giros que más atendemos. Toca cada uno para ver qué hacemos.</p>
 <div class="grid4">{sectores_html()}</div>
+</div></section>
+
+<section class="band" id="areas" style="padding-top:0"><div class="wrap">
+<h2>Áreas de práctica</h2>
+<p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta su conclusión. Toca «Ver más» en cada área.</p>
+<div class="grid3 four">{areas_html()}</div>
 </div></section>
 
 <section class="band how" id="como"><div class="wrap">
@@ -183,7 +183,7 @@ INDEX_BODY = f"""
 
 <section class="contact photo band" id="contacto"><div class="wrap">
 <div>
-<h2>Cuéntanos tu caso</h2>
+<h2>¿En qué te podemos ayudar?</h2>
 <p class="lead">Cuéntanos en pocas palabras qué está pasando. Un especialista en tu tema revisará tu mensaje y se pondrá en contacto contigo para orientarte y proponerte una cita.</p>
 <form class="card form" id="fContacto" novalidate>
 <label for="cNombre">Nombre</label><input id="cNombre" autocomplete="name" maxlength="120" required>
