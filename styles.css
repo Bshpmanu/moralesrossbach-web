@@ -465,3 +465,82 @@ h3{font-weight:600;letter-spacing:-.01em}
 .people .tags{align-items:flex-start;align-content:flex-start;align-self:stretch;margin:0 0 16px}
 .people .tags span{white-space:nowrap;line-height:1.35;font-size:12px;padding:3px 9px}
 .people .role{margin-bottom:10px}
+
+/* ===== MG Rent vibrante: blanco, letras negras, azul y amarillo ===== */
+.mgsite{--ink:#111;--soft:#3d3d3d;--bg:#fff;--slate:#1d4ed8;--blue:#1d4ed8;--blue-deep:#1239a6;--blue-soft:#eef3ff;--gold:#ffc21a;--gold-soft:#fff4cc;--laton:#ffc21a;--laton-claro:#ffd24d;--cream:#fff;--panel:#f5f8ff;--line:#e3e8f4;--link:#1d4ed8;color-scheme:light}
+.mgsite,.mgsite main{background:#fff;color:#111}
+.mgsite .head{background:#fff}
+.mgsite .nav a[aria-current]{text-decoration-color:var(--gold);text-decoration-thickness:3px}
+.mgsite h1,.mgsite h2,.mgsite h3{color:#111}
+.mgsite .lead{color:#3d3d3d}
+/* Portada */
+.mgsite .mghero{background:#fff url(assets/mg-edificio.jpg) right 35%/auto 125% no-repeat;color:#111}
+.mgsite .mghero::before{background:linear-gradient(90deg,#fff 0%,#fff 46%,rgba(255,255,255,.8) 60%,rgba(255,255,255,0) 80%)}
+.mgsite .mghero .mglogo{filter:brightness(0)}
+.mgsite .mghero h1{color:#111}
+.mgsite .mghero h1::after{content:"";display:block;width:120px;height:8px;background:var(--gold);margin-top:18px;border-radius:2px}
+.mgsite .mghero .copy::before{background:var(--blue);height:4px}
+.mgsite .mghero .lead{color:#2b2b2b}
+.mgsite .mghero .facts{color:#111}
+.mgsite .mghero .facts span::before{content:"● ";color:var(--blue)}
+.mgsite .mghero .btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.mgsite .mghero .btn.ghost{background:var(--gold);border-color:var(--gold);color:#111}
+.mgsite .subnav{background:#fff;border-bottom:3px solid var(--gold)}
+.mgsite .subnav a{color:#111;font-weight:500}
+.mgsite .subnav a:hover{color:var(--blue)}
+/* Secciones */
+.mgsite #servicios,.mgsite #saber,.mgsite #zonas,.mgsite #preguntas,.mgsite .pricing{background:#fff}
+.mgsite #como,.mgsite .lit{background:var(--blue-soft)}
+.mgsite .svc article h3{color:var(--blue)}
+.mgsite .svc article{border-color:var(--line)}
+.mgsite .steps li::before{color:var(--blue);font-weight:600}
+.mgsite .steps b{color:#111}
+.mgsite .steps li{color:#2b2b2b}
+/* Qué incluye: banda azul vibrante */
+.mgsite #incluye{background:var(--blue);color:#fff}
+.mgsite #incluye h2{color:#fff}
+.mgsite #incluye .lead{color:#dfe7ff}
+.mgsite .incl{border-top-color:var(--gold)}
+.mgsite .incl li{color:#fff;border-bottom-color:rgba(255,255,255,.22)}
+.mgsite .incl li::before{color:var(--gold);font-weight:600}
+/* Lo que debes saber */
+.mgsite .know article{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold)}
+.mgsite .know article:nth-child(odd){border-top-color:var(--blue)}
+.mgsite .know .k{color:var(--blue);font-weight:600}
+.mgsite .know p{color:#2b2b2b}
+/* Tablas */
+.mgsite .tblwrap{border-color:var(--line)}
+.mgsite .tbl th{background:var(--blue);color:#fff}
+.mgsite .tbl td{color:#111}
+.mgsite .tbl tbody tr:nth-child(even){background:#f7f9ff}
+.mgsite .tbl tr.on td{background:var(--gold-soft);color:#111;font-weight:600}
+.mgsite .tbl tr.on td:first-child{box-shadow:inset 5px 0 0 var(--gold)}
+/* Cotizadores */
+.mgsite .calc{background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue);box-shadow:0 20px 44px rgba(29,78,216,.12)}
+.mgsite .calc h3,.mgsite .paytitle{color:#111}
+.mgsite .money:focus-within{outline-color:var(--gold)}
+.mgsite .sum tfoot th,.mgsite .sum tfoot td{color:var(--blue);border-bottom-color:var(--blue)}
+.mgsite .btn.dark{background:var(--blue);border-color:var(--blue);color:#fff}
+.mgsite .btn.ghost-dark{border-color:#111;color:#111}
+.mgsite .zone{color:#3d3d3d}
+.mgsite .lit .box{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold)}
+.mgsite .lit .box h3{color:var(--blue)}
+/* Cifras */
+.mgsite .stats::before{background:linear-gradient(90deg,rgba(18,57,166,.94),rgba(29,78,216,.7))}
+.mgsite .nums dd{color:var(--gold)}
+.mgsite .nums div{border-top-color:var(--gold)}
+.mgsite .eyebrow{color:var(--gold)}
+/* Preguntas y contacto */
+.mgsite .faq{border-top-color:var(--blue)}
+.mgsite .faq summary::after{color:var(--blue)}
+.mgsite .contact{background:var(--gold-soft)}
+.mgsite .contact .card{border:1px solid #f1e2a8}
+.mgsite .acepto{color:#111!important}
+/* Páginas de pago y documentos */
+.mgsite .pagehead{background:#fff;border-bottom:5px solid var(--gold)}
+.mgsite .pagehead img{filter:brightness(0)}
+.mgsite .folio p{background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue)}
+.mgsite .uploads li{background:#fff}
+.mgsite .uploads li.con{border-color:var(--blue)}
+.mgsite .bar span{background:var(--blue)}
+@media(max-width:760px){.mgsite .mghero::before{background:linear-gradient(0deg,#fff 0%,rgba(255,255,255,.95) 55%,rgba(255,255,255,.8) 100%)}}
