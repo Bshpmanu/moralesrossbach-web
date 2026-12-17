@@ -312,6 +312,10 @@ PUBS = [
     dict(tipo="Artículo", titulo="Bitcoin no blockchain: censura y centralismo",
          meta="Revista Iberoamericana de Derecho Informático, segunda época, núm. 8 · Primer semestre de 2020 · Con Rodrigo Franco Pérez",
          resumen="¿Bitcoin y la cadena de bloques son lo mismo? Un análisis jurídico de por qué no, y de lo que significan la censura y la centralización para el dinero digital.", enlaces=[], lima=None, portada="assets/pub-revista-derecho-informatico-2020.jpg"),
+    dict(tipo="Entrevista", titulo="Ley de Rentas Justas y acceso a la vivienda en la Ciudad de México",
+         meta="Grupo Fórmula · «Fórmula Noticias» con Enrique Acevedo · 16 de diciembre de 2026",
+         resumen="¿Qué preocupa del dictamen de la nueva ley de rentas? En dos minutos, lo que puede cambiar para quienes rentan y para quienes tienen un inmueble en renta, y por qué el acceso a la vivienda sigue siendo el problema de fondo.",
+         enlaces=[("Ver en X", "https://x.com/Radio_Formula/status/2133304677819363407")], lima=None, miniatura="assets/pub-radio-formula-rentas-2026.jpg", fuente="X"),
     dict(tipo="Entrevista", titulo="Propiedad cultural",
          meta="IUS Canal Multimedia · Serie «Actividad creativa universitaria: crea y protege tu capital intelectual» · 20 de noviembre de 2026 · Conduce la Dra. María Guadalupe Ríos Sánchez",
          resumen="¿Las leyes de verdad protegen el patrimonio de las comunidades y de los creadores emergentes? Una conversación sobre los límites y los desafíos de la propiedad cultural.",
@@ -342,13 +346,15 @@ def pubs_html():
         elif p["tipo"] == "Libro" and p.get("prox", True):
             acciones += '<span class="pub-prox">Próximamente en Editorial Lima</span>'
         img = f'<img class="pub-img" src="{p["portada"]}" alt="Portada: {p["meta"].split(",")[0]}" loading="lazy">' if p.get("portada") else ''
-        if p.get("video"):
-            img = (f'<a class="pub-vid" href="{p["enlaces"][0][1]}" target="_blank" rel="noopener" aria-label="Ver en YouTube">'
-                   f'<img src="https://i.ytimg.com/vi/{p["video"]}/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true"></span></a>')
-        titulo = (f'<a href="{p["enlaces"][0][1]}" target="_blank" rel="noopener">{p["titulo"]}</a>' if p.get("video") else p["titulo"])
-        if p.get("video"):
+        es_vid = bool(p.get("video") or p.get("miniatura"))
+        if es_vid:
+            src = p.get("miniatura") or f'https://i.ytimg.com/vi/{p["video"]}/hqdefault.jpg'
+            img = (f'<a class="pub-vid" href="{p["enlaces"][0][1]}" target="_blank" rel="noopener" aria-label="{p["enlaces"][0][0]}">'
+                   f'<img src="{src}" alt="" loading="lazy"><span aria-hidden="true"></span></a>')
+        titulo = (f'<a href="{p["enlaces"][0][1]}" target="_blank" rel="noopener">{p["titulo"]}</a>' if es_vid else p["titulo"])
+        if es_vid:
             acciones = ""
-        out.append(f'<article class="pub{" con-img" if img else ""}{" con-vid" if p.get("video") else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{titulo}</h2>'
+        out.append(f'<article class="pub{" con-img" if img else ""}{" con-vid" if es_vid else ""}">{img}<div class="pub-tx"><p class="pub-tipo">{p["tipo"]}</p><h2>{titulo}</h2>'
                    f'<p class="pub-meta">{p["meta"]}</p>' + (f'<p>{p["resumen"]}</p>' if p["resumen"] else '')
                    + (f'<div class="pub-acc">{acciones}</div>' if acciones else '') + '</div></article>')
     return "\n".join(out)
