@@ -319,7 +319,7 @@ PUBS = [
     dict(tipo="Entrevista", titulo="Ley de Rentas Justas y acceso a la vivienda en la Ciudad de México",
          meta="Grupo Fórmula · «Fórmula Noticias» con Enrique Acevedo · 16 de diciembre de 2026 · 7 min",
          resumen="¿Qué preocupa de la nueva ley de rentas? La entrevista completa: lo que puede cambiar para quienes rentan y para quienes tienen un inmueble en renta, y por qué el acceso a la vivienda sigue siendo el problema de fondo.",
-         enlaces=[("Ver la entrevista completa", "assets/video/formula-noticias-rentas-2026-12-16b.mp4")], lima=None, miniatura="assets/pub-radio-formula-rentas-2026.jpg", fuente="X"),
+         enlaces=[("Ver la entrevista completa", "assets/video/formula-noticias-rentas-2026-12-16.mp4")], lima=None, miniatura="assets/pub-radio-formula-rentas-2026.jpg", fuente="X"),
     dict(tipo="Entrevista", titulo="Propiedad cultural",
          meta="IUS Canal Multimedia · Serie «Actividad creativa universitaria: crea y protege tu capital intelectual» · 20 de noviembre de 2026 · Conduce la Dra. María Guadalupe Ríos Sánchez",
          resumen="¿Las leyes de verdad protegen el patrimonio de las comunidades y de los creadores emergentes? Una conversación sobre los límites y los desafíos de la propiedad cultural.",
