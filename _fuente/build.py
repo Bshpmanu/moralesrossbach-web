@@ -304,7 +304,7 @@ PUBS = [
          resumen="Comisión, agencia y distribución explicadas desde su raíz común. Una guía para entender, y negociar mejor, los contratos con los que se mueven los productos en México.",
          enlaces=[], lima="https://limaeditorial.com.mx/"),
     dict(tipo="Artículo", titulo="La importancia de la teoría realista ante el nuevo paradigma judicial en Norteamérica",
-         meta="Revista Peruana de Derecho Constitucional, Tribunal Constitucional del Perú · 2025 · Con Ximena Guarneros Mendoza",
+         meta="Revista Peruana de Derecho Constitucional, Tribunal Constitucional del Perú · 2025",
          resumen="¿Qué pasa cuando los jueces deciden más por convicción que por la letra de la ley? Una lectura realista del giro que vive la justicia en Norteamérica y de por qué importa en América Latina.", enlaces=[("Leer el artículo", "https://revista.tc.gob.pe/index.php/revista/article/view/492")], lima=None),
     dict(tipo="Artículo", titulo="Replanteando el derecho patrimonial para la protección artesanal",
          meta="Revista de Investigaciones Jurídicas, Escuela Libre de Derecho y Tirant lo Blanch, núm. 47 · 2023 · pp. 223-240",
