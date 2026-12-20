@@ -34,8 +34,8 @@
     if (!aceptado()) { err.textContent = T.aviso; err.hidden = false; return; }
     if (nombre.length < 2) { err.textContent = T.nombre; err.hidden = false; return; }
     err.hidden = true;
-    var tema = document.getElementById('cArea').value, msg = document.getElementById('cMsg').value.trim();
-    var texto = T.hola + nombre + T.tema + tema + '.' + (msg ? '\n' + msg : '') + '\n' + T.acepte;
+    var msg = document.getElementById('cMsg').value.trim();
+    var texto = T.hola + nombre + '.' + (msg ? '\n' + msg : '') + '\n' + T.acepte;
     window.location.href = 'https://wa.me/' + (window.MR_WA || '') + '?text=' + encodeURIComponent(texto);
   });
 })();

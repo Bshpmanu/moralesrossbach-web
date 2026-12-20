@@ -220,7 +220,6 @@ INDEX_BODY = f"""
 <p class="lead">Cuéntanos en pocas palabras qué está pasando. Un especialista en tu tema revisará tu mensaje y se pondrá en contacto contigo para orientarte y proponerte una cita.</p>
 <form class="card form" id="fContacto" novalidate>
 <label for="cNombre">Nombre</label><input id="cNombre" autocomplete="name" maxlength="120" required>
-<label for="cArea">Tema</label><select id="cArea">{OPCIONES_AREA}</select>
 <label for="cMsg">Tu asunto, en pocas palabras</label><textarea id="cMsg" rows="4" maxlength="1200"></textarea>
 <label class="acepto"><input type="checkbox" class="gate-ok" id="cAcepto"> <span>He leído y acepto el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</span></label>
 <p class="err" id="cErr" hidden></p>
@@ -238,7 +237,7 @@ INDEX_BODY = f"""
 </div>
 </div></section>
 <script>window.MR_WA="{WA_NUM}";</script>
-<script src="assets/sitio.js" defer></script>
+<script src="assets/sitio.js?v=20261220" defer></script>
 </main>
 """
 
