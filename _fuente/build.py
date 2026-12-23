@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223g">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223h">\n')
 
 
 def header(current):
@@ -173,7 +173,7 @@ INDEX_BODY = f"""
 
 
 <section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
-<h2>Equipo</h2>
+<details class="desplegar"><summary><h2>Equipo</h2><span class="ab">Ver al equipo</span><span class="ce">Cerrar</span></summary>
 <div class="grid3 people four five">
 <article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
@@ -190,7 +190,7 @@ INDEX_BODY = f"""
 
 <article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult Moreno</h3><p class="role">Encargado de dirección estratégica de proyectos</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Director en BBVA.</li><li>Asesor en proyectos estratégicos inmobiliarios y de desarrollo de negocios.</li><li>Licenciado en Administración por la UNAM.</li><li>Maestro en Desarrollo Inmobiliario por el ITAM y la Universidad Complutense de Madrid.</li></ul></details></article>
 </div>
-<p class="leer-mas"><button class="btn" type="button" onclick="this.closest('section').classList.add('abierto');this.parentNode.remove()">Ver todo el equipo</button></p>
+</details>
 </div></section>
 
 
