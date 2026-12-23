@@ -747,3 +747,12 @@ h2{font-size:clamp(30px,3.6vw,42px)}
 h1,h2,.hero h1{font-weight:400;letter-spacing:-.015em}
 h1{font-size:clamp(40px,5.6vw,64px)}
 h2{font-size:clamp(32px,3.8vw,46px)}
+/* Áreas de práctica: el título despliega la lista */
+.desplegar>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.desplegar>summary::-webkit-details-marker{display:none}
+.desplegar>summary h2{margin:0}
+.desplegar>summary span{font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.desplegar>summary .ce,.desplegar[open]>summary .ab{display:none}
+.desplegar[open]>summary .ce{display:inline}
+.desplegar[open]>summary{border-bottom:0}
+.desplegar[open]>.lead{margin-top:4px}

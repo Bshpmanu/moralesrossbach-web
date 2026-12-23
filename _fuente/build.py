@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223f">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223g">\n')
 
 
 def header(current):
@@ -129,17 +129,20 @@ INDEX_BODY = f"""
 </div></section>
 
 <section class="band" id="areas" style="padding-top:0"><div class="wrap">
-<h2>Áreas de práctica</h2>
+<details class="desplegar"><summary><h2>Áreas de práctica</h2><span class="ab">Ver las áreas</span><span class="ce">Cerrar</span></summary>
 <p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta su conclusión.</p>
 <div class="grid3 four">{areas_html()}</div>
+</details>
 </div></section>
 
 <section class="band how" id="como"><div class="wrap">
 <h2>Cómo trabajamos</h2>
-<div class="prosa">
-<p>Primero nos cuentas el asunto, en persona o a distancia. Después te entregamos por escrito un dictamen con la ruta, los riesgos y los honorarios de cada etapa, para que sepas desde el principio qué vamos a hacer y cuánto cuesta.</p>
-<p>A partir de ahí te acompañamos en lo que tu negocio necesite: contratos, negociaciones, juicios y cumplimiento.</p>
-</div>
+<p class="lead">Tres pasos, y sabes desde el principio qué vamos a hacer y cuánto cuesta.</p>
+<ol class="circuit tres">
+<li><span class="paso"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3"/></svg><i>1</i></span><b>Agenda tu cita</b><span>nos cuentas tu asunto en persona o a distancia</span></li>
+<li><span class="paso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><i>2</i></span><b>Dictaminamos tu caso</b><span>la ruta, los riesgos y los honorarios por etapas, por escrito</span></li>
+<li><span class="paso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><i>3</i></span><b>Te acompañamos en cada paso</b><span>de tu negocio: contratos, negociaciones, juicios y cumplimiento</span></li>
+</ol>
 </div></section>
 
 <section class="mg band" id="mg"><div class="wrap">
