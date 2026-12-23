@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223b">\n')
 
 
 def header(current):
@@ -173,6 +173,7 @@ INDEX_BODY = f"""
 <p class="lead">Morales Rossbach nació en 2015 como un despacho pequeño, fundado por los abogados Ricardo Neyra y Manuel Fernández Morales, con una idea sencilla: ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
 <p>Desde entonces hemos crecido asunto por asunto. Hoy participamos en fusiones y adquisiciones de alto calado, llevamos litigios relevantes a nivel nacional y acompañamos a empresas, desarrolladores, inversionistas y propietarios en la Ciudad de México y el interior de la República.</p>
 <p>Seguimos trabajando como el primer día: escuchamos el asunto completo, preferimos resolver en la negociación o en la primera audiencia y llegamos a sentencia cuando el asunto lo exige.</p>
+<p class="leer-mas"><button class="btn" type="button" onclick="this.closest('section').classList.add('abierto');this.parentNode.remove()">Leer más</button></p>
 <blockquote class="lema"><p>Tocando a tu puerta.</p><footer>Lema del despacho. Como las cartas de San Pablo, que llegaban a cada comunidad, vamos a donde está tu asunto.</footer></blockquote>
 </div>
 <img class="side" src="assets/foto-acuerdo.jpg" alt="Dos personas cierran un acuerdo con un apretón de manos" loading="lazy">
