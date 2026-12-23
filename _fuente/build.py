@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223">\n')
 
 
 def header(current):
@@ -237,7 +237,7 @@ INDEX_BODY = f"""
 </div>
 </div></section>
 <script>window.MR_WA="{WA_NUM}";</script>
-<script src="assets/sitio.js?v=20261220" defer></script>
+<script src="assets/sitio.js?v=20261223" defer></script>
 </main>
 """
 
@@ -378,6 +378,7 @@ PUBS_BODY = f"""<main>
 <div class="pub-list">
 {pubs_html()}
 </div>
+<div class="pub-mas"><button class="btn" type="button" onclick="document.querySelector('.pub-list').classList.add('todas');this.parentNode.remove()">Ver todas las publicaciones</button></div>
 </div></section>
 </main>
 """
@@ -385,7 +386,7 @@ PUBS_BODY = f"""<main>
 
 PAGES = {
     "index.html": ("Morales Rossbach · Abogados", "Despacho de abogados en la Ciudad de México y el interior de la República: corporativo, litigio, inmobiliario, laboral, fiscal y marcas.", "", INDEX_BODY),
-    "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,000, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
+    "mg-rent.html": ("MG Rent · Arrendamiento con respaldo legal", "MG Rent, área de arrendamientos de Morales Rossbach: contratos, póliza jurídica desde $3,500, tabulador, cobertura, litigio y cotizador en línea.", "mg", MG_BODY),
     "mg-rent-pago.html": ("MG Rent · Pago confirmado", "Confirmación del pago de tu póliza jurídica MG Rent.", "mg", pago_body()),
     "mg-rent-documentos.html": ("MG Rent · Sube tus documentos", "Sube los documentos de tu póliza o asunto de MG Rent.", "mg", docs_body()),
     "publicaciones.html": ("Publicaciones · Morales Rossbach", "Libros, artículos, entrevistas y videos de los abogados de Morales Rossbach.", "publicaciones", PUBS_BODY),
