@@ -717,3 +717,7 @@ main .pub-meta,main .pub.con-vid p{text-align:left}
 #equipo:not(.abierto) .people>article:nth-child(n+3){display:none}
 #equipo .leer-mas{display:flex;justify-content:center;margin-top:16px}
 }
+@media(max-width:600px){
+#preguntas:not(.abierto) .faq>details:nth-child(n+4){display:none}
+#preguntas .leer-mas{display:flex;justify-content:center;margin-top:16px}
+}

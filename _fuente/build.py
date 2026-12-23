@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223c">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223d">\n')
 
 
 def header(current):
@@ -215,6 +215,7 @@ INDEX_BODY = f"""
 <details><summary>¿Atienden fuera de la Ciudad de México?</summary><p>Sí. Atendemos en nuestra oficina de la colonia Del Valle Sur y a distancia en el interior de la República, con firma electrónica cuando el trámite lo permite.</p></details>
 <details><summary>¿Lo que les cuente es confidencial?</summary><p>Sí. Lo que nos compartes queda protegido por el secreto profesional y lo tratamos conforme a nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a>.</p></details>
 </div>
+<p class="leer-mas"><button class="btn" type="button" onclick="this.closest('section').classList.add('abierto');this.parentNode.remove()">Ver todas las preguntas</button></p>
 </div></section>
 
 <section class="contact photo band" id="contacto"><div class="wrap">
