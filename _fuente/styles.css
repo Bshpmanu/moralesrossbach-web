@@ -723,7 +723,7 @@ main .pub-meta,main .pub.con-vid p{text-align:left}
 }
 
 /* Menos plantilla: títulos en serif, enlaces discretos, etiquetas como texto */
-:root{--titulos:"Source Serif 4",Georgia,serif}
+:root{--titulos:"Newsreader",Georgia,serif}
 h1,h2,.lema p,.prosa p:first-child{font-family:var(--titulos)}
 h1,h2{font-weight:500;letter-spacing:-.01em;line-height:1.1}
 h2{font-size:clamp(30px,3.6vw,42px)}
@@ -743,3 +743,7 @@ h2{font-size:clamp(30px,3.6vw,42px)}
 #areas .grid3.four article{padding-top:22px;padding-bottom:22px}
 @media(max-width:600px){.prosa p:first-child{font-size:21px}}
 .prosa p{text-align:left;hyphens:manual}
+/* Estilo de despachos de primer nivel: serif ligera en títulos (como Sullivan & Cromwell), sans sobria en texto */
+h1,h2,.hero h1{font-weight:400;letter-spacing:-.015em}
+h1{font-size:clamp(40px,5.6vw,64px)}
+h2{font-size:clamp(32px,3.8vw,46px)}
