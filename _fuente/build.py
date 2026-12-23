@@ -16,7 +16,7 @@ WA_FLOTANTE = f'<script src="assets/wa-flotante.js" data-wa="{WA_NUM}" defer></s
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">')
 
 
 def head(title, desc):
@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223d">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223e">\n')
 
 
 def header(current):
@@ -100,7 +100,7 @@ AREA_IMG = ["corporativo", "litigio", "administrativo", "inmobiliario", "laboral
 
 def areas_html():
     return "".join(
-        f'<article class="area"><img class="aimg" src="assets/area-{AREA_IMG[n]}.jpg" alt="" loading="lazy"><span class="num">{n + 1:02d}</span><h3>{t}</h3>'
+        f'<article class="area"><h3>{t}</h3>'
         f'<ul class="list">{"".join(f"<li>{i}</li>" for i in items)}</ul>'
         f'<details class="mas"><summary>Ver más</summary><p>{l}</p></details></article>'
         for n, (t, items, l) in enumerate(AREAS))
@@ -124,33 +124,22 @@ INDEX_BODY = f"""
 
 <section class="band" id="sectores"><div class="wrap">
 <h2>Sectores</h2>
-<p class="lead">Conocemos la operación de los giros que más atendemos. Toca cada uno para ver qué hacemos.</p>
+<p class="lead">Conocemos la operación de los giros que más atendemos.</p>
 <div class="grid4">{sectores_html()}</div>
 </div></section>
 
 <section class="band" id="areas" style="padding-top:0"><div class="wrap">
 <h2>Áreas de práctica</h2>
-<p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta su conclusión. Toca «Ver más» en cada área.</p>
+<p class="lead">Un mismo equipo atiende el asunto desde la consulta hasta su conclusión.</p>
 <div class="grid3 four">{areas_html()}</div>
 </div></section>
 
 <section class="band how" id="como"><div class="wrap">
 <h2>Cómo trabajamos</h2>
-<p class="lead">Tres pasos, y sabes desde el principio qué vamos a hacer y cuánto cuesta.</p>
-<ol class="circuit tres">
-<li><span class="paso"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3"/></svg><i>1</i></span><b>Agenda tu cita</b><span>nos cuentas tu asunto en persona o a distancia</span></li>
-<li><span class="paso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><i>2</i></span><b>Dictaminamos tu caso</b><span>la ruta, los riesgos y los honorarios por etapas, por escrito</span></li>
-<li><span class="paso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><i>3</i></span><b>Te acompañamos en cada paso</b><span>de tu negocio: contratos, negociaciones, juicios y cumplimiento</span></li>
-</ol>
-</div></section>
-
-<section class="photo stats band" aria-label="El despacho en cifras"><div class="wrap">
-<p class="eyebrow">Un aliado para tu negocio, no un costo fijo más</p>
-<dl class="nums">
-<div><dd>20</dd><dt>años de práctica en litigio civil y mercantil</dt></div>
-<div><dd>+90 %</dd><dt>de nuestros litigios se resuelven en audiencia preliminar o de conciliación</dt></div>
-<div><dd>2015</dd><dt>año de fundación del despacho, en la Ciudad de México</dt></div>
-</dl>
+<div class="prosa">
+<p>Primero nos cuentas el asunto, en persona o a distancia. Después te entregamos por escrito un dictamen con la ruta, los riesgos y los honorarios de cada etapa, para que sepas desde el principio qué vamos a hacer y cuánto cuesta.</p>
+<p>A partir de ahí te acompañamos en lo que tu negocio necesite: contratos, negociaciones, juicios y cumplimiento.</p>
+</div>
 </div></section>
 
 <section class="mg band" id="mg"><div class="wrap">
@@ -173,17 +162,15 @@ INDEX_BODY = f"""
 <h2>Nosotros</h2>
 <p class="lead">Morales Rossbach nació en 2015 como un despacho pequeño, fundado por los abogados Ricardo Neyra y Manuel Fernández Morales, con una idea sencilla: ser un aliado de los negocios de sus clientes, no un costo fijo más.</p>
 <p>Desde entonces hemos crecido asunto por asunto. Hoy participamos en fusiones y adquisiciones de alto calado, llevamos litigios relevantes a nivel nacional y acompañamos a empresas, desarrolladores, inversionistas y propietarios en la Ciudad de México y el interior de la República.</p>
-<p>Seguimos trabajando como el primer día: escuchamos el asunto completo, preferimos resolver en la negociación o en la primera audiencia y llegamos a sentencia cuando el asunto lo exige.</p>
+<p>Seguimos trabajando como el primer día: escuchamos el asunto completo y preferimos resolver en la negociación o en la primera audiencia, donde termina más del 90 % de nuestros litigios. Llegamos a sentencia cuando el asunto lo exige.</p>
 <p class="leer-mas"><button class="btn" type="button" onclick="this.closest('section').classList.add('abierto');this.parentNode.remove()">Leer más</button></p>
-<blockquote class="lema"><p>Tocando a tu puerta.</p><footer>Lema del despacho. Como las cartas de San Pablo, que llegaban a cada comunidad, vamos a donde está tu asunto.</footer></blockquote>
 </div>
-<img class="side" src="assets/foto-acuerdo.jpg" alt="Dos personas cierran un acuerdo con un apretón de manos" loading="lazy">
+<blockquote class="lema"><p>Tocando a tu puerta.</p><footer>Lema del despacho. Como las cartas de San Pablo, que llegaban a cada comunidad, vamos a donde está tu asunto.</footer></blockquote>
 </div></section>
 
 
 <section class="band team" id="equipo" style="padding-top:0"><div class="wrap">
 <h2>Equipo</h2>
-<p class="lead">Las personas que llevan tu asunto.</p>
 <div class="grid3 people four five">
 <article><img class="pic" src="assets/equipo-manuel.jpg" alt="Dr. Manuel Fernández Morales"><h3>Dr. Manuel<br>Fernández Morales</h3><p class="role">Socio director</p><p class="tags"><span>Mercantil</span><span>Inmobiliario</span><span>Propiedad intelectual</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list">
 <li>Socio director desde 2015: litigio y consultoría civil, mercantil y corporativa.</li>
