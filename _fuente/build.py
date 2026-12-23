@@ -28,7 +28,7 @@ def head(title, desc):
             f'<meta property="og:image" content="{OG_BASE}og-mr-200.png">\n'
             '<meta property="og:image:width" content="200">\n<meta property="og:image:height" content="200">\n'
             '<link rel="icon" href="assets/favicon.png">\n'
-            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223b">\n')
+            f'{FONTS}\n<link rel="stylesheet" href="styles.css?v=20261223c">\n')
 
 
 def header(current):
@@ -163,6 +163,7 @@ INDEX_BODY = f"""
 <div><b>Gastos aparte</b>La póliza cubre honorarios; copias, derechos, peritos y mudanza los paga el propietario.</div>
 <div><b>Con escritura</b>Para demandar necesitamos copia de la escritura o título de propiedad.</div>
 </div>
+<p class="leer-mas"><button class="btn" type="button" onclick="this.closest('section').classList.add('abierto');this.parentNode.remove()">Ver más</button></p>
 <a class="btn ghost" href="https://www.mgrent.mx/">Precios, cobertura y cotizador en mgrent.mx</a>
 </div>
 </div></section>
@@ -199,6 +200,7 @@ INDEX_BODY = f"""
 
 <article><div class="pic ini" aria-hidden="true">FR</div><h3>Mtro. Fernando<br>Renoult Moreno</h3><p class="role">Encargado de dirección estratégica de proyectos</p><p class="tags"><span>Finanzas</span><span>Desarrollo inmobiliario</span></p><details class="mas"><summary>Ver trayectoria</summary><ul class="list"><li>Director en BBVA.</li><li>Asesor en proyectos estratégicos inmobiliarios y de desarrollo de negocios.</li><li>Licenciado en Administración por la UNAM.</li><li>Maestro en Desarrollo Inmobiliario por el ITAM y la Universidad Complutense de Madrid.</li></ul></details></article>
 </div>
+<p class="leer-mas"><button class="btn" type="button" onclick="this.closest('section').classList.add('abierto');this.parentNode.remove()">Ver todo el equipo</button></p>
 </div></section>
 
 

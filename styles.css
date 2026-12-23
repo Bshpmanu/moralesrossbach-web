@@ -710,3 +710,10 @@ main .pub-meta,main .pub.con-vid p{text-align:left}
 #nosotros:not(.abierto) .lead~p:not(.leer-mas),#nosotros:not(.abierto) .lema{display:none}
 }
 @media(min-width:601px){.leer-mas{display:none}}
+@media(max-width:600px){
+#mg:not(.abierto) .points{display:none}
+#mg .logo{max-width:150px}
+#mg .leer-mas{margin:4px 0 14px}
+#equipo:not(.abierto) .people>article:nth-child(n+3){display:none}
+#equipo .leer-mas{display:flex;justify-content:center;margin-top:16px}
+}
