@@ -308,7 +308,7 @@ PUBS = [
     dict(tipo="Entrevista", titulo="Análisis en vivo: la crisis entre Estados Unidos y Cuba",
          meta="La Octava · 28 de diciembre de 2026",
          resumen="",
-         enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=_BbcU-pIav4&t=1260s")], lima=None, video="_BbcU-pIav4"),
+         enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=_BbcU-pIav4&t=1515s")], lima=None, video="_BbcU-pIav4"),
     dict(tipo="Entrevista", titulo="¿La Ley de Rentas en la Ciudad de México provocará aumentos?",
          meta="Milenio Televisión · 19 de diciembre de 2026",
          resumen="Qué puede pasar con la nueva ley: propietarios que prefieran vender, una selección más estricta de inquilinos, el papel de la nueva procuraduría y por qué el fondo del problema es económico.",
