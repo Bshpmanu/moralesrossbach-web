@@ -308,7 +308,7 @@ PUBS = [
     dict(tipo="Entrevista", titulo="«Justicia con todas sus letras» en La Octava",
          meta="La Octava · 28 de diciembre de 2026 · 7 min",
          resumen="",
-         enlaces=[("Ver la entrevista completa", "assets/video/la-octava-justicia-2026-12-28.mp4")], lima=None, miniatura="assets/pub-la-octava-2026-12-28.jpg", fuente="La Octava"),
+         enlaces=[("Ver en YouTube", "https://www.youtube.com/watch?v=8p4hJl5Ogt4")], lima=None, video="8p4hJl5Ogt4"),
     dict(tipo="Entrevista", titulo="¿La Ley de Rentas en la Ciudad de México provocará aumentos?",
          meta="Milenio Televisión · 19 de diciembre de 2026",
          resumen="Qué puede pasar con la nueva ley: propietarios que prefieran vender, una selección más estricta de inquilinos, el papel de la nueva procuraduría y por qué el fondo del problema es económico.",
