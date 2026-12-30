@@ -756,3 +756,12 @@ h2{font-size:clamp(32px,3.8vw,46px)}
 .desplegar[open]>summary .ce{display:inline}
 .desplegar[open]>summary{border-bottom:0}
 .desplegar[open]>.lead{margin-top:4px}
+/* Redes */
+.redes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.redes a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.redes svg{width:18px;height:18px;fill:currentColor;flex:none}
+.foot .redes b{font-weight:600;color:#fff;margin-right:2px}
+.foot .redes a{color:#fff;opacity:.85}
+.foot .redes a:hover{opacity:1}
+.data dd.redes a{color:inherit}
+@media(max-width:600px){.redes span{display:none}.redes svg{width:22px;height:22px}}
