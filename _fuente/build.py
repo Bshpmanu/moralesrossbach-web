@@ -7,9 +7,9 @@ import os, shutil
 from mg_page import mg_body, pago_body, docs_body
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-WA_NUM = "525530167165"
-WA_TXT = "+52 55 3016 7165"
-MAIL = "manuel.morales@moralesrossbach.com"
+WA_NUM = "525586122141"
+WA_TXT = "+52 55 8612 2141"
+MAIL = "mmorales@moralesrossbach.com"
 YEAR = "2026"
 OG_BASE = "https://www.moralesrossbach.com/assets/"
 WA_FLOTANTE = f'<script src="assets/wa-flotante.js" data-wa="{WA_NUM}" defer></script>\n'

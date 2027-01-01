@@ -1,8 +1,8 @@
 """Página de MG Rent: contenido del deck «MG Rent para clientes» y de la landing de MG Rent."""
 
-MG_WA_NUM = "525530167165"
-MG_WA_TXT = "+52 55 3016 7165"
-MG_MAIL = "manuel.morales@moralesrossbach.com"
+MG_WA_NUM = "525586122141"
+MG_WA_TXT = "+52 55 8612 2141"
+MG_MAIL = "mmorales@moralesrossbach.com"
 
 SERVICIOS = [
     ("Contrato de arrendamiento", "Redactado o revisado en tu favor, seas propietario o inquilino, y al día con la regulación de la Ciudad de México.",
